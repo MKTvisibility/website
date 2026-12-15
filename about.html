@@ -3,18 +3,44 @@
 <script defer src="wolf-theme/navigation.js"></script>
 <link rel="stylesheet" href="wolf-theme/home-backdrop.css?v=24">
 <style>
-.about-hero .lead { max-width: 58ch; }
-.wolf-site main .about-hero h1 { max-width: 21ch; white-space: normal; }
-.about-projects { scroll-margin-top: 6rem; }
-.about-projects .grid { align-items: stretch; grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.about-projects .card h3 { margin-top: 0; }
-.about-team { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: clamp(16px, 3vw, 30px); align-items: center; margin-top: 2rem; }
-.about-team img { display: block; width: 100%; height: auto; border-radius: 10px; }
-.about-team h2 { margin-top: 0; }
-@media (max-width: 760px) {
-  .about-projects .grid, .about-team { grid-template-columns: minmax(0, 1fr); }
-  .about-team img { max-width: 320px; }
+.about-hero .about-hero-detail { margin-block: 12px 20px; }
+@media (min-width: 701px) {
+  .wolf-site main .about-hero h1 {
+    max-width: 60%;
+    font-size: clamp(1.55rem, 3.15vw, 3.15rem);
+    white-space: nowrap;
+  }
 }
+.about-team {
+  width: min(1080px, calc(100% - 32px));
+  max-width: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 3vw, 30px);
+}
+.about-team-photo { position: relative; }
+.about-team-photo img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: left center;
+  border-radius: 10px;
+}
+.about-team h2 { margin-top: 0; }
+@media (max-width: 1000px) {
+  .about-team { max-width: 770px; grid-template-columns: minmax(0, 1fr); }
+  .about-team-photo img { position: static; width: 100%; height: auto; }
+}
+
+.about-bios { margin-top: 40px; }
+.about-bios h2 { margin: 0 0 18px; }
+.about-bios h3 { margin: 0 0 6px; }
+.about-bio-role { color: var(--green); font-weight: 700; }
+.about-bios .grid { align-items: stretch; }
 </style>
 <link rel="canonical" href="https://mktvisibility.com/about.html">
 <meta property="og:image" content="https://mktvisibility.com/wolf-theme/assets/hero.webp">
@@ -40,50 +66,29 @@
 </header><main id="top"><section class="hero compact draft-hero about-hero"><picture class="draft-hero-art">
   <source media="(max-width: 700px)" srcset="wolf-theme/assets/hero-mobile.webp">
   <img src="wolf-theme/assets/hero.webp" alt="" width="1672" height="941" fetchpriority="high">
-</picture><div class="wrap">
-  <div class="eyebrow">Colorado small-business marketing</div>
-  <h1>Help small businesses get found and stay connected</h1>
-  <p class="lead">You can do good work for years and still hear, “I had no idea you were here.” We started MKT Visibility to help small businesses hear that less often.</p>
-  <div class="actions">
-    <a class="btn" href="index.html#services">See How We Can Help</a>
-    <a class="btn secondary" href="#community-projects">Explore Our Community Projects</a>
-  </div>
-</div></section>
-<section class="section" aria-labelledby="mission-heading">
-  <div class="wrap panel">
-    <h2 id="mission-heading">Helping customers find you</h2>
-    <p>We help with the practical things that make it easier for customers to find you, understand what you offer and take the next step: your website, Google Business Profile, social media, photos and video.</p>
-    <p>We also want to help build a local network where small business owners, nonprofits and people just starting out can share what they’ve learned, point customers toward one another, and find people to work with. Showing up in search helps people find your door. Hearing your story gives them a reason to walk through it.</p>
-  </div>
-</section>
-<section class="section about-projects" id="community-projects" aria-labelledby="projects-heading">
-  <div class="wrap">
-    <h2 id="projects-heading">Meet our sister projects</h2>
-    <div class="grid">
-      <article class="card">
-        <h3><a href="https://lovinglongmont.com/">Loving Longmont</a></h3>
-        <p>Our hometown guide and storytelling project. It connects neighbors with local businesses, nonprofits and events. We’re working toward a print edition and opportunities for local writers, photographers and student reporters to share their work.</p>
-      </article>
-      <article class="card">
-        <h3><a href="https://mktcolorado.com/">MKT Colorado</a></h3>
-        <p>Our statewide guide to independent businesses, makers and local experiences worth exploring, town by town.</p>
-      </article>
-      <article class="card">
-        <h3><a href="https://opentheorycove.com/">Open Theory Cove</a></h3>
-        <p>Our creative shop for personalized journals, gifts and CoveScapes browser start pages. Running our own shop keeps us close to the same questions our clients face: How do people find us? And what helps them decide to buy?</p>
-      </article>
-    </div>
-    <section class="panel about-team" id="team" aria-labelledby="team-heading">
-      <img src="wolf-theme/assets/michelle-tim-professional.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Michelle Skolyak and Tim Skolyak of MKT Visibility">
-      <div>
-        <h2 id="team-heading">Who’s behind this</h2>
-        <p>Michelle and Tim Skolyak are the team behind MKT Visibility.</p>
-        <a href="contact.html#contact-form">Get in touch</a>
-      </div>
-    </section>
+</picture><div class="wrap"><div class="eyebrow">Strategy • Content • Visibility</div><h1>Get Found. Stay Connected.</h1><p class="lead">You can do good work for years and still hear, “I had no idea you were here.” We started MKT Visibility to help small businesses hear that less often.</p><p class="about-hero-detail">We help with the practical things that make it easier for customers to find you, understand what you offer and take the next step: your website, Google Business Profile, social media, photos and video.</p><div class="actions"><a class="btn" href="visibility-check.html">Explore Visibility Check</a><a class="btn secondary" href="#team">Meet the team</a><a class="btn secondary" href="contact.html#contact-form">Contact MKT Visibility</a></div></div></section>
+<div class="bar"><div class="wrap"><span>Colorado Based</span><span>Built for Small Business</span><span class="bar-pair"><span>Flexible Monthly Support</span><span class="bar-paw" aria-hidden="true"></span><span>Photography + Digital in One Place</span></span><span>No Full-Time Marketing Hire Needed</span></div></div><section class="section"><div class="wrap panel about-team"><div class="about-team-photo"><img src="wolf-theme/assets/mkt-team.webp" width="1080" height="689" loading="lazy" decoding="async" alt="Tim, Michelle, and Kayli together"></div><div><h2>Why MKT Visibility?</h2><p>We want to help build a local network where small business owners, nonprofits and people just starting out can share what they’ve learned, point customers toward one another, and find people to work with. Showing up in search helps people find your door. Hearing your story gives them a reason to walk through it.</p><p>Through <a href="https://lovinglongmont.com/">Loving Longmont</a>, we connect neighbors with local businesses, nonprofits and events. We’re working toward a print edition and opportunities for local writers, photographers and student reporters. <a href="https://mktcolorado.com/">MKT Colorado</a> helps people discover independent businesses and makers across the state. And through <a href="https://opentheorycove.com/">Open Theory Cove</a>, our creative shop for personalized journals, gifts and CoveScapes browser start pages, we get to tackle the same questions our clients do: How do people find us, and what helps them decide to buy?</p><a class="btn" href="contact.html#contact-form">Meet us through a conversation</a></div></div>
+<section class="wrap about-bios" id="team" aria-labelledby="team-heading">
+  <h2 id="team-heading">Meet the MKT Visibility team</h2>
+  <div class="grid">
+    <article class="card">
+      <h3>Michelle Skolyak</h3>
+      <div class="about-bio-role">Photography, Web Design &amp; Digital Marketing</div>
+      <p>Michelle helps small businesses get found online and make a strong first impression. She designs and manages websites, creates original photography that shows customers the people and work behind a business, and uses local SEO to help customers find what they’re looking for. Her marketing experience helps her bring those pieces together so customers can easily understand what a business offers and take the next step.</p>
+    </article>
+    <article class="card">
+      <h3>Tim Skolyak</h3>
+      <div class="about-bio-role">Data Analysis &amp; Project Planning</div>
+      <p>Tim brings a background in data analysis and project planning to MKT Visibility. His experience leading community initiatives through the Commerce City Veterans Commission also includes managing event budgets and working with local organizations. For clients, that translates into a practical approach: look at the information, decide which improvements deserve time and budget, and turn those priorities into a clear plan.</p>
+    </article>
+    <article class="card">
+      <h3>Kayli Elliott</h3>
+      <div class="about-bio-role">Sales &amp; Business Development</div>
+      <p>Kayli brings sales experience to MKT Visibility and helps small business owners find the right marketing support for their goals and budget. She asks what you want to accomplish, explains which services can help, and makes it clear what you can expect before you decide. Whether you need a one-time project or ongoing support, Kayli helps you choose where to start.</p>
+    </article>
   </div>
 </section>
-</main><footer class="draft-footer">
+</section></main><footer class="draft-footer">
   <div class="wolf-wrap">
     <div class="draft-footer-grid">
       <div>
