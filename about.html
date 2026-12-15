@@ -14,11 +14,13 @@
 .about-team {
   width: min(1080px, calc(100% - 32px));
   max-width: none;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(16px, 3vw, 30px);
+  display: flow-root;
 }
-.about-team-photo { align-self: start; }
+.about-team-photo {
+  float: left;
+  width: calc((100% - clamp(16px, 3vw, 30px)) / 2);
+  margin: 0 clamp(16px, 3vw, 30px) 18px 0;
+}
 .about-team-photo img {
   display: block;
   width: 100%;
@@ -26,8 +28,9 @@
   border-radius: 10px;
 }
 .about-team h2 { margin-top: 0; }
-@media (max-width: 1000px) {
-  .about-team { max-width: 770px; grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 700px) {
+  .about-team { max-width: 770px; }
+  .about-team-photo { float: none; width: 100%; margin: 0 0 20px; }
 }
 
 .about-bios { margin-top: 40px; }
@@ -61,7 +64,7 @@
   <source media="(max-width: 700px)" srcset="wolf-theme/assets/hero-mobile.webp">
   <img src="wolf-theme/assets/hero.webp" alt="" width="1672" height="941" fetchpriority="high">
 </picture><div class="wrap"><div class="eyebrow">Strategy • Content • Visibility</div><h1>Get Found. Stay Connected.</h1><p class="lead">You can do good work for years and still hear, “I had no idea you were here.” We started MKT Visibility to help small businesses hear that less often.</p><p class="about-hero-detail">We help with the practical things that make it easier for customers to find you, understand what you offer and take the next step: your website, Google Business Profile, social media, photos and video.</p><div class="actions"><a class="btn" href="visibility-check.html">Explore Visibility Check</a><a class="btn secondary" href="#team">Meet the team</a><a class="btn secondary" href="contact.html#contact-form">Contact MKT Visibility</a></div></div></section>
-<div class="bar"><div class="wrap"><span>Colorado Based</span><span>Built for Small Business</span><span class="bar-pair"><span>Flexible Monthly Support</span><span class="bar-paw" aria-hidden="true"></span><span>Photography + Digital in One Place</span></span><span>No Full-Time Marketing Hire Needed</span></div></div><section class="section"><div class="wrap panel about-team"><div class="about-team-photo"><img src="wolf-theme/assets/mkt-team.webp" width="1080" height="689" loading="lazy" decoding="async" alt="Tim, Michelle, and Kayli together"></div><div><h2>Why MKT Visibility?</h2><p>We want to help build a local network where small business owners, nonprofits and people just starting out can share what they’ve learned, point customers toward one another, and find people to work with. Showing up in search helps people find your door. Hearing your story gives them a reason to walk through it.</p><p>Through <a href="https://lovinglongmont.com/">Loving Longmont</a>, we connect neighbors with local businesses, nonprofits and events. We’re working toward a print edition and opportunities for local writers, photographers and student reporters. <a href="https://mktcolorado.com/">MKT Colorado</a> helps people discover independent businesses and makers across the state.</p><p>Our commitment to small businesses comes from firsthand experience. Beyond MKT Visibility, each of us has our own entrepreneurial journey.</p><p>Michelle owns <a href="https://opentheorycove.com/">Open Theory Cove</a>, a creative business offering personalized journals, gifts, digital products and CoveScapes browser start pages. Tim operates <a href="https://linktr.ee/art.ificially_intelligent">Tim Skolyak Creations</a>, pursuing his own creative and entrepreneurial ventures. Kayli and her husband, Camron, are building their business through <a href="https://www.facebook.com/mtn.custom">MTN Customs</a>, specializing in automotive detailing, customization and vehicle protection.</p><p>While our individual businesses serve different markets, we face many of the same challenges as the businesses we support: building brand awareness, reaching customers, earning trust and creating sustainable growth.</p><p>These experiences help shape the vision behind MKT Visibility, Loving Longmont and MKT Colorado. We believe that by sharing knowledge, supporting one another and creating opportunities, we can build stronger businesses and more connected communities.</p><p>We aren't simply helping businesses grow — we're growing alongside them.</p><a class="btn" href="contact.html#contact-form">Meet us through a conversation</a></div></div>
+<div class="bar"><div class="wrap"><span>Colorado Based</span><span>Built for Small Business</span><span class="bar-pair"><span>Flexible Monthly Support</span><span class="bar-paw" aria-hidden="true"></span><span>Photography + Digital in One Place</span></span><span>No Full-Time Marketing Hire Needed</span></div></div><section class="section"><div class="wrap panel about-team"><div class="about-team-photo"><img src="wolf-theme/assets/mkt-team.webp" width="1080" height="689" loading="lazy" decoding="async" alt="Tim, Michelle, and Kayli together"></div><h2>Why MKT Visibility?</h2><p>We want to help build a local network where small business owners, nonprofits and people just starting out can share what they’ve learned, point customers toward one another, and find people to work with. Showing up in search helps people find your door. Hearing your story gives them a reason to walk through it.</p><p>Through <a href="https://lovinglongmont.com/">Loving Longmont</a>, we connect neighbors with local businesses, nonprofits and events. We’re working toward a print edition and opportunities for local writers, photographers and student reporters. <a href="https://mktcolorado.com/">MKT Colorado</a> helps people discover independent businesses and makers across the state.</p><p>Our commitment to small businesses comes from firsthand experience. Beyond MKT Visibility, each of us has our own entrepreneurial journey.</p><p>Michelle owns <a href="https://opentheorycove.com/">Open Theory Cove</a>, a creative business offering personalized journals, gifts, digital products and CoveScapes browser start pages. Tim operates <a href="https://linktr.ee/art.ificially_intelligent">Tim Skolyak Creations</a>, pursuing his own creative and entrepreneurial ventures. Kayli and her husband, Camron, are building their business through <a href="https://www.facebook.com/mtn.custom">MTN Customs</a>, specializing in automotive detailing, customization and vehicle protection.</p><p>While our individual businesses serve different markets, we face many of the same challenges as the businesses we support: building brand awareness, reaching customers, earning trust and creating sustainable growth.</p><p>These experiences help shape the vision behind MKT Visibility, Loving Longmont and MKT Colorado. We believe that by sharing knowledge, supporting one another and creating opportunities, we can build stronger businesses and more connected communities.</p><p>We aren't simply helping businesses grow — we're growing alongside them.</p><a class="btn" href="contact.html#contact-form">Meet us through a conversation</a></div>
 <section class="wrap about-bios" id="team" aria-labelledby="team-heading">
   <h2 id="team-heading">Meet the MKT Visibility team</h2>
   <div class="grid">
