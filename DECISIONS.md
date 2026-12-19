@@ -8,3 +8,5 @@ Public, durable technical decisions only. For each new entry record date, decisi
 - Keep edits scoped, preserve approved layouts and shared behavior, and review relevant diffs before publishing. Use Git history for rollback and review rather than replacing files blindly.
 - Existing wolf-theme shared styles and navigation are the starting point for changes.
 - Keep individual service and location landing pages consistent without replacing their distinct useful content.
+
+2026-12-19 — Load the browser exclusion check before GA4 and assets/contact-clicks.js on public pages. Use analytics-preferences.html per browser. Verify website_click, phone_click, email_click and directions_click in GA4 after rollout.
