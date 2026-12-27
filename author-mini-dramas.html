@@ -22,6 +22,8 @@
   /* Three distinct author options with comfortable card widths on every screen. */
   #options .author-option-grid{grid-template-columns:1fr}
   #options .author-option .button{width:100%;max-width:100%;white-space:normal;text-align:center}
+  #options .author-option .price sup{font-size:.55em;line-height:0;vertical-align:super}
+  #options .author-hosting-note{margin:18px 0 0;color:var(--muted);line-height:1.5}
   @media(min-width:1100px){#options .author-option-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 </head>
@@ -68,7 +70,7 @@
       <div class="author-option-grid">
         <article class="author-option">
           <h3>Bring your own video</h3>
-          <div class="price">Free</div>
+          <div class="price">Free<sup>*</sup></div>
           <p><strong>Free video on your author profile</strong></p>
           <p>Already have a book trailer or mini-drama? Let readers discover your story through your own video on your free author listing in the Loving Colorado community network.</p>
           <ul>
@@ -80,7 +82,7 @@
         </article>
         <article class="author-option">
           <h3>Create your own with AI consulting</h3>
-          <div class="price">$149 <span>per hour</span></div>
+          <div class="price">$149<sup>*</sup> <span>per hour</span></div>
           <p><strong>One-hour minimum</strong></p>
           <p>Want to learn how to turn your own writing into a mini-drama? Take the creative lead and use AI-assisted video tools to tell your story.</p>
           <ul>
@@ -93,7 +95,7 @@
         </article>
         <article class="author-option featured">
           <h3>Let us create it for you</h3>
-          <div class="price"><span>Starting at</span> $1,580</div>
+          <div class="price"><span>Starting at</span> $1,580<sup>*</sup></div>
           <p>Work with MKT Visibility to adapt your selected scenes into a custom promotional mini-drama.</p>
           <ul>
             <li>Story and script development</li>
@@ -106,6 +108,7 @@
           <a class="button primary" href="/contact.html#contact-form">Request a project estimate</a>
         </article>
       </div>
+      <p class="author-hosting-note"><strong>* Optional video hosting:</strong> Host your video on your own public YouTube channel and share the link with us for free embedding on your author profile, or have us host your video for <strong>$20 per month</strong>.</p>
       <p class="author-timeline"><strong>Production timeline: up to three weeks for a standard mini-drama</strong> once the project scope and source materials are approved. More complex projects may require additional time, which we'll discuss before beginning.</p>
     </div>
   </section>
