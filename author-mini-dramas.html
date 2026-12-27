@@ -14,7 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="wolf-theme/theme.css?v=alpine-wolf-2">
 <link rel="stylesheet" href="wolf-theme/home-backdrop.css?v=26">
-<link rel="stylesheet" href="author-book.css?v=20261227-author-height-2">
+<link rel="stylesheet" href="author-book.css?v=20261227-matched-fit-1">
 <script defer src="wolf-theme/navigation.js"></script>
 </head>
 <body class="wolf-site wolf-author">
@@ -140,18 +140,6 @@
     <p class="draft-footer-legal">© 2026 MKT Visibility. Service prices are proposals, subject to final scope confirmation.<br>Advertising spend and third-party costs are separate unless specifically included in a written agreement.</p>
   </div>
 </footer>
-<script>
-  // Reserve the actual navigation height when fitting the desktop book.
-  (() => {
-    const header = document.querySelector('.wolf-header');
-    const feature = document.querySelector('.author-feature');
-    if (!header || !feature) return;
-    const fit = () => feature.style.setProperty('--author-header-height', Math.ceil(header.getBoundingClientRect().height) + 'px');
-    fit();
-    if ('ResizeObserver' in window) new ResizeObserver(fit).observe(header);
-    else window.addEventListener('resize', fit);
-  })();
-</script>
 <script defer src="/assets/external-links.js"></script>
 </body>
 </html>
