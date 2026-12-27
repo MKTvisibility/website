@@ -23,3 +23,7 @@ html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:#ff
 @media(min-width:1181px){.mast-nav .main-links{gap:clamp(7px,.8vw,12px);flex-wrap:nowrap}.mast-nav .main-links .button{padding-inline:12px}}
 @media(min-width:1051px) and (max-width:1180px){.mast-nav{flex-wrap:wrap;gap:10px;min-height:75px;padding:8px 0}.menu-toggle{display:inline-flex}.main-links{display:none;width:100%;justify-content:flex-start;padding:10px 0 14px;gap:10px 18px}.main-links.open{display:flex}.main-links a{font-size:14px;min-height:36px}.main-links .button{padding:9px 13px}}
 .main-links .button.red{white-space:normal}
+
+/* Compact claim CTA: keep the full label on a single line on desktop. */
+.mast-nav .main-links .button.red{font-size:13px;line-height:1.2;min-height:44px;padding:10px 12px;white-space:normal}
+@media(min-width:1181px){.mast-nav .main-links .button.red{font-size:clamp(11px,.9vw,12.5px);white-space:nowrap;flex:0 0 auto;padding-inline:11px}}
