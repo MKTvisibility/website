@@ -211,3 +211,24 @@
 @media (min-width: 701px) {
   #service-options { min-height: clamp(205px, 20vw, 275px); display: grid; align-items: center; }
 }
+
+/* Approved MKT Visibility brand refresh — secondary pages. */
+body.wolf-site{--navy:#092b40;--deep:#062332;--green:#087044;--green2:#e9f7f8;--cream:#fff;--white:#fff;--text:#18313d;--muted:#42606a;--line:#dce7e9;background:#fff;color:var(--text);font:16px/1.48 Arial,Helvetica,sans-serif}
+body.wolf-site :is(h1,h2,h3){font-family:Georgia,"Times New Roman",serif;color:#092b40;letter-spacing:-.035em;line-height:1.12}
+body.wolf-site .eyebrow{color:#005e65;font:800 12px/1.4 Arial,sans-serif;text-transform:uppercase;letter-spacing:.13em}
+body.wolf-site .wolf-header{background:#fff;border-bottom:1px solid #d9e4e7;box-shadow:none;color:#092b40}
+body.wolf-site .wolf-header nav.wolf-wrap{width:min(1300px,calc(100% - 64px));max-width:none;min-height:80px;padding:0;gap:18px}
+body.wolf-site .wolf-header .wolf-logo img{width:130px;max-height:64px;height:auto;object-fit:contain}
+body.wolf-site .wolf-header .wolf-links{gap:clamp(11px,1.65vw,24px);justify-content:flex-end}
+body.wolf-site .wolf-header .wolf-links a{font:800 clamp(12px,1.1vw,15px)/1.35 Arial,sans-serif}
+body.wolf-site .wolf-header .wolf-links a[aria-current="page"]{text-decoration:underline;text-underline-offset:4px}
+body.wolf-site :is(.btn,.wolf-button){font:800 clamp(13px,1.18vw,16px)/1.35 Arial,sans-serif;border-radius:6px;min-height:44px;padding:10px 20px;background:#007b82;color:white;box-shadow:none}
+body.wolf-site :is(.btn,.wolf-button):hover{background:#005e65;color:white}
+body.wolf-site .wolf-header .wolf-button{background:#087044;color:white}
+body.wolf-site .wolf-header .wolf-button:hover{background:#055733}
+body.wolf-site .btn:is(.outline,.secondary){color:#092b40;background:white;border:1px solid #092b40}
+body.wolf-site .btn:is(.outline,.secondary):hover{background:#e9f7f8;color:#092b40}
+body.wolf-site footer:not(.site-footer){background:#062332;color:#d9e9eb}
+body.wolf-site footer:not(.site-footer) a{color:#d9e9eb}
+@media(max-width:1050px){body.wolf-site .wolf-header nav.wolf-wrap{min-height:75px;padding:8px 0;gap:10px}body.wolf-site .wolf-header .wolf-logo img{width:110px}body.wolf-site .wolf-header .wolf-menu:not([hidden]){display:inline-flex;order:1;padding:8px 14px;min-height:42px;border:1px solid #dce7e9;border-radius:6px}body.wolf-site .wolf-header .wolf-links{display:none;width:100%;order:2;justify-content:flex-start;padding:10px 0 14px;gap:10px 18px}body.wolf-site .wolf-header .wolf-menu[aria-expanded="true"]+.wolf-links{display:flex}body.wolf-site .wolf-header .wolf-links a{font-size:14px;min-height:36px}}
+@media(max-width:760px){body.wolf-site .wolf-header nav.wolf-wrap{width:calc(100% - 32px)}}
