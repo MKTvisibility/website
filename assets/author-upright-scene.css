@@ -1,0 +1,72 @@
+/* The upright book is a single photograph. All writing and video are separate accessible HTML. */
+body .author-feature.upright-author-section,
+body.wolf-site.wolf-author main>section.author-feature.upright-author-section{padding:0;background:#70482e}
+body .book-frame.upright-book-frame{width:100%;max-width:none;margin:0 auto;container-type:normal}
+body .upright-author-scene{box-sizing:border-box;color:#092c40}
+body .upright-author-scene>div,body .upright-author-scene>figure{min-width:0;margin:0}
+body .upright-author-scene>figure{text-align:center;display:flex;flex-direction:column;align-items:center}
+body .upright-author-scene video{display:block;aspect-ratio:9/16;height:auto;object-fit:contain;background:#071f2c;border-radius:7px;box-shadow:0 3px 10px #0003;margin-inline:auto}
+body .upright-author-scene figcaption{color:#243b46;text-align:center}
+body .upright-author-scene figcaption a{color:#092c40;text-decoration:underline}
+body .upright-author-scene .actions{display:flex;flex-direction:column;align-items:stretch}
+body .upright-author-scene .actions .button{width:100%;text-align:center;justify-content:center}
+body .upright-author-scene .actions .book-explore,body .book.upright-author-scene .actions .button:not(.red){background:#007c85;color:#fff}
+body .upright-author-scene .actions .book-discuss,body .book.upright-author-scene .actions .button.red{background:#c8101e;color:#fff}
+body .bio-upright-scene .bio-copy h2{margin:0;color:#092c40;border:0;padding:0}
+body .bio-upright-scene .bio-copy p{color:#253640}
+@media(min-width:1100px){
+ body .author-feature-grid.upright-author-scene,body .book.upright-author-scene,body .bio-upright-scene{
+  --book-width:100vw;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;
+  width:100%;max-width:none;min-height:0;aspect-ratio:2/1;gap:7%;
+  padding:5.7% 22.2% 5.2%;margin:0;border:0;border-radius:0;box-shadow:none;
+  background:#70482e url("author-upright-scene.webp") center/100% 100% no-repeat;
+ }
+ body .upright-author-scene>figure{padding:0;border:0;align-self:start}
+ body .author-feature .author-feature-grid.upright-author-scene .eyebrow,body .book.upright-author-scene .eyebrow{
+  color:#006975;font:800 clamp(10px,.88vw,16px)/1.35 Arial,sans-serif;letter-spacing:.12em;margin:0 0 .55vw;
+ }
+ body.wolf-author main .author-feature-grid.upright-author-scene .book-title,
+ body .author-feature-grid.upright-author-scene .book-title,body .book.upright-author-scene h3{
+  font:700 clamp(32px,3.3vw,74px)/1.06 Georgia,"Times New Roman",serif;letter-spacing:-.04em;color:#092c40;max-width:100%;margin:0;
+ }
+ body .upright-author-scene .book-title::after,body .upright-author-scene .sweep::after{width:45%;margin:.25em 0 .35em}
+ body .author-feature .author-feature-grid.upright-author-scene .intro,
+ body .author-feature .author-feature-grid.upright-author-scene .detail,body .book.upright-author-scene p:not(.eyebrow){
+  font:400 clamp(12px,1.1vw,24px)/1.38 Georgia,"Times New Roman",serif;color:#23343b;max-width:none;margin:.55vw 0 0;
+ }
+ body .author-feature .author-feature-grid.upright-author-scene .actions,body .book.upright-author-scene .actions{margin:.85vw 0 0;gap:.42vw;width:100%;max-width:none}
+ body .author-feature .author-feature-grid.upright-author-scene .actions .button,body .book.upright-author-scene .actions .button{
+  font:800 clamp(12px,1vw,20px)/1.35 Arial,sans-serif;min-height:0;padding:.6vw .7vw;border-radius:4px;
+ }
+ body .author-feature .author-feature-grid.upright-author-scene video,body .book.upright-author-scene video,body .bio-upright-scene video{
+  width:min(100%,18.5vw);max-height:none;
+ }
+ body .author-feature .author-feature-grid.upright-author-scene figcaption,body .book.upright-author-scene figcaption{
+  font:400 clamp(11px,.91vw,18px)/1.28 Arial,sans-serif;max-width:100%;margin:.55vw 0 0;
+ }
+ /* Only the bio feature bleeds out of its existing editorial page column. */
+ body:has(.bio-upright-scene){overflow-x:clip}
+ body .author-page #story.bio-upright-scene{display:grid;width:100vw;margin:42px calc(50% - 50vw);padding:5.3vw 22.2vw 5.2vw}
+ body .author-page #story.bio-upright-scene .author-story-video{float:none;width:100%;margin:0}
+ body .bio-upright-scene .bio-copy h2{font:700 clamp(28px,2.55vw,54px)/1.08 Georgia,serif;margin:0 0 .65vw}
+ body .bio-upright-scene .bio-copy p{font:400 clamp(12px,1.01vw,22px)/1.32 Georgia,serif;margin:.5vw 0 0;max-width:none}
+}
+@media(max-width:1099px){
+ body .author-feature.upright-author-section,body .book-frame.upright-book-frame{
+  padding:20px 12px;background:#70482e url("author-upright-scene.webp") center/cover no-repeat;
+ }
+ body .author-feature-grid.upright-author-scene,body .book.upright-author-scene,body .author-page #story.bio-upright-scene{
+  display:grid;width:min(680px,100%);max-width:none;min-height:0;aspect-ratio:auto;grid-template-columns:1fr;gap:24px;
+  margin:0 auto;padding:28px clamp(18px,5vw,36px);border:6px solid #173c52;border-radius:10px;
+  background:linear-gradient(90deg,#e6d3b3,#fbf5e7 8%,#fbf5e7 92%,#e6d3b3);
+  box-shadow:0 4px 15px #241a1640;
+ }
+ body .author-feature-grid.upright-author-scene .book-title,body.wolf-author main .author-feature-grid.upright-author-scene .book-title,body .book.upright-author-scene h3{font:700 clamp(32px,6vw,48px)/1.08 Georgia,serif;color:#092c40}
+ body .author-feature .author-feature-grid.upright-author-scene .intro,body .author-feature .author-feature-grid.upright-author-scene .detail,body .book.upright-author-scene p:not(.eyebrow),body .bio-upright-scene .bio-copy p{font:400 17px/1.45 Georgia,serif;margin:12px 0 0;max-width:none}
+ body .author-feature .author-feature-grid.upright-author-scene .actions,body .book.upright-author-scene .actions{margin-top:18px;gap:8px;width:100%;max-width:none}
+ body .author-feature .author-feature-grid.upright-author-scene .actions .button,body .book.upright-author-scene .actions .button{min-height:44px;font:700 14px/1.4 Arial,sans-serif}
+ body .author-feature .author-feature-grid.upright-author-scene video,body .book.upright-author-scene video,body .bio-upright-scene video{width:min(100%,300px);max-height:none}
+ body .upright-author-scene>figure{border-top:1px solid #d0bc96;padding-top:20px}
+ body .author-page #story.bio-upright-scene{margin:42px auto}
+ body .author-page #story.bio-upright-scene .author-story-video{float:none;width:100%;margin:0}
+}
