@@ -16,6 +16,29 @@
 <link rel="stylesheet" href="wolf-theme/home-backdrop.css?v=26">
 <link rel="stylesheet" href="author-book.css?v=20261227-matched-fit-1">
 <script defer src="wolf-theme/navigation.js"></script>
+<style>
+/* This tabletop treatment belongs only to the MKT Visibility author page. */
+body.wolf-site.wolf-author main>section.author-feature{
+  background:#755139 url("assets/author-walnut-desk.webp") center center/cover no-repeat;
+  box-shadow:inset 0 3px 12px #25150c38;
+}
+.author-book-surface{display:none}
+@media(min-width:981px){
+  body.wolf-author .author-feature-grid{position:relative;isolation:isolate;background:none}
+  .author-book-surface{
+    display:block;position:absolute;inset:0;z-index:-1;pointer-events:none;
+    filter:drop-shadow(0 11px 8px #21120780) drop-shadow(0 2px 2px #21120760);
+  }
+  .author-book-surface::before{
+    content:"";position:absolute;inset:0;
+    background:url("assets/author-open-book.webp") center/100% 100% no-repeat;
+    clip-path:polygon(1.7% 92.7%,4.95% 10.1%,5.15% 9.15%,5.55% 8.8%,6.125% 8.65%,7.8% 8.65%,10.7% 5.5%,11.2% 5.35%,16% 5.8%,22% 5.9%,27% 5.3%,32% 3.9%,36% 2.9%,40% 2.35%,43% 2.4%,46% 3.3%,48.3% 5.05%,49.9% 7.95%,51.7% 5.15%,54% 3.45%,57% 2.65%,60% 2.55%,64% 3.15%,69% 4.35%,74% 5.5%,79% 5.95%,84% 5.75%,88.7% 5.4%,92.1% 8.65%,94% 8.7%,94.8% 9.0%,95% 10.3%,98.25% 92.7%,98.15% 94.2%,97.55% 94.85%,54.65% 94.85%,53.6% 95.55%,52.4% 96.1%,50% 96.4%,47.5% 96.1%,46.25% 95.55%,45.2% 94.85%,2.45% 94.85%,1.9% 94.2%);
+  }
+}
+@media(max-width:980px){
+  body.wolf-site.wolf-author main>section.author-feature{padding:24px 0;background-size:auto 100%}
+}
+</style>
 </head>
 <body class="wolf-site wolf-author">
 <header class="wolf-header">
@@ -40,6 +63,7 @@
 <main id="top">
   <section class="author-feature" aria-labelledby="book-heading">
     <div class="wrap author-feature-grid">
+      <span class="author-book-surface" aria-hidden="true"></span>
       <div>
         <p class="eyebrow">Creative marketing for authors</p>
         <h1 class="book-title" id="book-heading">Bring your book <em>to life.</em></h1>
