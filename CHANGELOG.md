@@ -8,3 +8,5 @@
 Append short, dated public-safe summaries of meaningful changes. Include relevant paths and verification; use Git commit history for full diffs. Do not include confidential plans, customer data or private messages.
 
 2026-12-19 — Load the browser exclusion check before GA4 and assets/contact-clicks.js on public pages. Use analytics-preferences.html per browser. Verify website_click, phone_click, email_click and directions_click in GA4 after rollout.
+
+2026-12-26 — Updated the author page's desktop open-book layout to size against the viewport height below navigation; retained normal-flow mobile and short-screen layout. Updated the stylesheet cache key. Source checked; browser rendering still requires verification.
