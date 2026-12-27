@@ -32,7 +32,7 @@ document.addEventListener('click', (event) => {
    resource destinations in the footer. The static navigation remains a no-JS fallback. */
 if (document.body.classList.contains('wolf-site') && links) {
   const core = [
-    ['Home','/'],['Services','/#services'],['Our Network','/#network'],
+    ['Home','/'],['Services','/#services'],['Claim Your Business','/claim-your-business.html'],['Our Network','/#network'],
     ['Traveling Cameras','/#traveling-cameras'],['For Authors','/author-mini-dramas.html'],
     ['About','/about.html'],['Contact','/contact.html#contact-form'],
     ['Request a Quote','/contact.html#contact-form']
@@ -46,7 +46,7 @@ if (document.body.classList.contains('wolf-site') && links) {
   const footer=document.querySelector('.draft-footer-links');
   const firstRow=footer?.querySelector('.draft-footer-row')||footer;
   if(firstRow){
-    const extra=[['Our Network','/#network'],['Traveling Cameras','/#traveling-cameras'],['AI & Automation','/ai-and-automation.html'],['Blog','/blog.html'],['FAQ','/#faq'],['MKT Colorado','https://mktcolorado.com/'],['Free directory listing','https://lovingcolorado.org/contact.html#claim-listing']];
+    const extra=[['Our Network','/#network'],['Traveling Cameras','/#traveling-cameras'],['AI & Automation','/ai-and-automation.html'],['Blog','/blog.html'],['FAQ','/#faq'],['MKT Colorado','https://mktcolorado.com/'],['Free directory listing','/claim-your-business.html#claim-listing']];
     for(const [label,href] of extra){
       const absolute=new URL(href,location.origin);
       if([...footer.querySelectorAll('a')].some(a=>a.href===absolute.href))continue;
