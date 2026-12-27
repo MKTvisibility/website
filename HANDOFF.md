@@ -12,3 +12,5 @@ Replace this short handoff after meaningful work with date, scope, affected path
 2026-12-19 — Load the browser exclusion check before GA4 and assets/contact-clicks.js on public pages. Use analytics-preferences.html per browser. Verify website_click, phone_click, email_click and directions_click in GA4 after rollout.
 
 2026-12-26 — Author hero: `author-book.css` and `author-mini-dramas.html` now size the open book to the desktop viewport, allowing its content to expand normally if space is limited. Mobile rules, video, pricing and links remain unchanged. Source review complete; rendered layout/deployment verification pending.
+
+2026-12-27 — Homepage redesign: `index.html`, `mkt-home.css`, and eleven WebP assets under `assets/mkt-home/`. Kept contact form, author page, analytics and pricing files untouched. Services and monthly support cards link to existing sections/contact pending finalized service and pricing page. Source checked for duplicate IDs, anchors and external-link attributes; live rendering pending.
