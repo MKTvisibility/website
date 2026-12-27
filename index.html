@@ -30,6 +30,19 @@
 .home-author-options .author-hosting-note{margin:18px 0 0;color:var(--muted);line-height:1.5}
 @media(max-width:1050px){.home-author-options .author-option-grid{grid-template-columns:1fr}}
 </style>
+<style>
+.home-reviews{padding:clamp(36px,5vw,70px) 0;background:#f7f9f7}
+.review-section-heading{text-align:center;margin:0 auto 28px}
+.review-section-heading .eyebrow{margin-bottom:8px}
+.review-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,24px);max-width:1200px;margin-inline:auto}
+.google-review-card{display:flex;flex-direction:column;align-items:center;min-width:0;background:#fff;border:1px solid #dfe8e1;border-radius:16px;padding:clamp(22px,3vw,35px);box-shadow:0 12px 35px #06243b0c;text-align:center}
+.review-stars{color:#ab7300;font-size:24px;line-height:1.2;letter-spacing:4px}
+.google-review-card blockquote{font-size:clamp(16px,1.45vw,20px);line-height:1.6;color:#092b40;margin:18px 0 24px;flex:1}
+.review-attribution strong{display:block;color:#092b40;font-size:17px}
+.review-attribution p{color:#42606a;font-size:14px;line-height:1.45;margin:5px 0 0}
+.review-attribution .review-source{font-size:13px;margin-top:10px}
+@media(max-width:760px){.review-card-grid{grid-template-columns:1fr}.google-review-card{padding:25px 20px}}
+</style>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -131,7 +144,24 @@
       <p class="author-timeline"><strong>Production timeline: up to three weeks for a standard mini-drama</strong> once the project scope and source materials are approved. More complex projects may require additional time, which we'll discuss before beginning.</p>
     </div>
   </section>
-<section class="home-extras" aria-label="More about MKT Visibility"><div class="wrap"><details id="reviews"><summary>What our clients say</summary><h2>Google Reviews</h2><div aria-label="5 out of 5 stars" style="color:#ab7300">★★★★★</div><blockquote>“MKT Visibility was extremely helpful in identifying and providing actionable solutions for improving the visibility of our small business online. Would highly recommend!”</blockquote><strong>Nate Simineri</strong><p>Scoops on the Corner · Longmont, Colorado · November 2026</p></details><details id="faq"><summary>Frequently asked questions</summary><div class="faq">
+<section class="home-reviews" id="reviews" aria-labelledby="reviews-title">
+  <div class="wrap">
+    <div class="review-section-heading"><p class="eyebrow">Google Reviews</p><h2 id="reviews-title">What Our Clients Say</h2></div>
+    <div class="review-card-grid">
+      <article class="google-review-card">
+        <div class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>“MKT Visibility was extremely helpful in identifying and providing actionable solutions for improving the visibility of our small business online. Would highly recommend!”</blockquote>
+        <div class="review-attribution"><strong>Nate Simineri</strong><p>Owner, Scoops on the Corner · Longmont, Colorado</p><p class="review-source">5-star Google review · November 2026</p></div>
+      </article>
+      <article class="google-review-card">
+        <div class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote>“Working with MKT has been such a wonderful experience! Their quick responses, patience, and willingness to work with me have meant so much. They’ve helped me share Eryndor with more people and bring my vision to life. As a first-time author, I’m incredibly grateful for their support and enthusiasm. Thank you for being part of this journey!”</blockquote>
+        <div class="review-attribution"><strong>Jeremy Belmont</strong><p>Author of <em>Eryndor: The Lost Song</em></p><p class="review-source">5-star Google review · December 2026</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="home-extras" aria-label="More about MKT Visibility"><div class="wrap"><details id="faq"><summary>Frequently asked questions</summary><div class="faq">
 <details><summary>Do I have to sign up for every service?</summary><p>No. Choose individual one-time or ongoing services based on your priorities. We confirm the scope and total estimate before work begins.</p></details>
 <details><summary>Do you create the content for me?</summary><p>Yes. Depending on the services you choose, MKT can write copy, create branded graphics, schedule posts and produce original photography or video when included or agreed separately.</p></details>
 <details><summary>Can you fix my website too?</summary><p>Website SEO and conversion improvements are available as a one-time service for up to five priority pages and calls to action. Larger redesigns, new websites, and other ongoing website support are quoted separately.</p></details>
