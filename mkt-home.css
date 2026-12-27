@@ -18,3 +18,8 @@ html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:#ff
 /* Match the approved high-resolution photo crop on small screens. */
 @media(max-width:760px){.traveling>img{aspect-ratio:39/17;object-fit:cover;object-position:center}}
 @media(min-width:1051px){.mast-nav .main-links{gap:clamp(8px,1.1vw,18px)}}
+
+/* Keep the longer claim button and the rest of the navigation on one row. */
+@media(min-width:1181px){.mast-nav .main-links{gap:clamp(7px,.8vw,12px);flex-wrap:nowrap}.mast-nav .main-links .button{padding-inline:12px}}
+@media(min-width:1051px) and (max-width:1180px){.mast-nav{flex-wrap:wrap;gap:10px;min-height:75px;padding:8px 0}.menu-toggle{display:inline-flex}.main-links{display:none;width:100%;justify-content:flex-start;padding:10px 0 14px;gap:10px 18px}.main-links.open{display:flex}.main-links a{font-size:14px;min-height:36px}.main-links .button{padding:9px 13px}}
+.main-links .button.red{white-space:normal}

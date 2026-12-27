@@ -32,7 +32,7 @@ document.addEventListener('click', (event) => {
    resource destinations in the footer. The static navigation remains a no-JS fallback. */
 if (document.body.classList.contains('wolf-site') && links) {
   const core = [
-    ['Home','/'],['Services','/#services'],['Claim Your Business','/claim-your-business.html'],['Our Network','/#network'],
+    ['Home','/'],['Services','/#services'],['Claim Your Colorado Business Profile','/claim-your-business.html'],['Our Network','/#network'],
     ['Traveling Cameras','/#traveling-cameras'],['For Authors','/author-mini-dramas.html'],
     ['About','/about.html'],['Contact','/contact.html#contact-form'],
     ['Request a Quote','/contact.html#contact-form']
