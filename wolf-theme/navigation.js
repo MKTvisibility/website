@@ -27,3 +27,32 @@ document.addEventListener('click', (event) => {
     window.gtag?.('event', 'visibility_check_click');
   }
 });
+
+/* Match the approved homepage navigation on secondary pages; preserve legacy
+   resource destinations in the footer. The static navigation remains a no-JS fallback. */
+if (document.body.classList.contains('wolf-site') && links) {
+  const core = [
+    ['Home','/'],['Services','/#services'],['Our Network','/#network'],
+    ['Traveling Cameras','/#traveling-cameras'],['For Authors','/author-mini-dramas.html'],
+    ['About','/about.html'],['Contact','/contact.html#contact-form'],
+    ['Request a Quote','/contact.html#contact-form']
+  ];
+  links.replaceChildren(...core.map(([label,href])=>{
+    const a=document.createElement('a');a.textContent=label;a.href=href;
+    if(label==='Request a Quote')a.className='wolf-button';
+    else if(location.pathname===new URL(href,location.origin).pathname && !href.startsWith('/#'))a.setAttribute('aria-current','page');
+    return a;
+  }));
+  const footer=document.querySelector('.draft-footer-links');
+  const firstRow=footer?.querySelector('.draft-footer-row')||footer;
+  if(firstRow){
+    const extra=[['Our Network','/#network'],['Traveling Cameras','/#traveling-cameras'],['AI & Automation','/ai-and-automation.html'],['Blog','/blog.html'],['FAQ','/#faq'],['MKT Colorado','https://mktcolorado.com/'],['Free directory listing','https://lovingcolorado.org/contact.html#claim-listing']];
+    for(const [label,href] of extra){
+      const absolute=new URL(href,location.origin);
+      if([...footer.querySelectorAll('a')].some(a=>a.href===absolute.href))continue;
+      const a=document.createElement('a');a.href=href;a.textContent=label;
+      if(absolute.origin!==location.origin){a.target='_blank';a.rel='noopener noreferrer'}
+      firstRow.append(a);
+    }
+  }
+}
