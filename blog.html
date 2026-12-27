@@ -28,6 +28,47 @@ footer{background:var(--deep);color:#b8c8cf;padding:40px 0}.foot{display:grid;gr
     white-space: nowrap;
   }
 }
+
+/* Blog-only compact hero: keep the wolf in proportion and never crop its artwork.
+   The pale blue background extends the scene to the full browser width. */
+.wolf-site main .blog-hero.draft-hero {
+  --blog-hero-height: clamp(260px, 29vw, 460px);
+  min-height: var(--blog-hero-height);
+  padding-block: 25px;
+}
+.wolf-site main .blog-hero .draft-hero-art {
+  background: linear-gradient(105deg, #f6fbff 0%, #eaf5fd 72%);
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+.wolf-site main .blog-hero .draft-hero-art img {
+  object-fit: contain;
+  object-position: right center;
+  width: auto;
+  max-width: 100%;
+  height: 100%;
+  left: auto;
+  right: 0;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 30%);
+  mask-image: linear-gradient(90deg, transparent, #000 30%);
+}
+.wolf-site main .blog-hero .draft-hero-art::after { display: none; }
+.wolf-site main .blog-hero + .bar { margin-top: 0; }
+@media (max-width: 700px) {
+  .wolf-site main .blog-hero.draft-hero {
+    min-height: 0;
+    padding-block: 0 20px;
+  }
+  .wolf-site main .blog-hero .draft-hero-art {
+    height: clamp(150px, 48vw, 300px);
+  }
+  .wolf-site main .blog-hero .draft-hero-art img {
+    width: 100%;
+    object-position: center;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
 </style>
 <link rel="canonical" href="https://mktvisibility.com/blog.html">
 <meta property="og:image" content="https://mktvisibility.com/wolf-theme/assets/hero.webp">
