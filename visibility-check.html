@@ -18,35 +18,28 @@
 <link rel="stylesheet" href="wolf-theme/home-backdrop.css?v=26">
 <link rel="canonical" href="https://mktvisibility.com/visibility-check.html">
 <style>
-.visibility-page .order-layout { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(22px, 4vw, 48px); align-items: start; }
-.visibility-page main > .order-layout { padding-top: 42px; }
-.visibility-page .order-panel, .visibility-page .coverage-card, .visibility-page .process-card {
-  background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 8px 24px #06243b10;
-}
-.visibility-page .coverage-grid, .visibility-page .process-grid { display: grid; gap: 14px; }
-.visibility-page .coverage-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 20px; }
-.visibility-page .coverage-card, .visibility-page .process-card { padding: 18px; }
-.visibility-page .coverage-card:last-child { grid-column: 1 / -1; }
-.visibility-page .coverage-card img { display: block; width: min(100%, 190px); height: auto; margin-bottom: 8px; }
-.visibility-page :is(.coverage-card, .process-card) :is(h3, p) { margin: 0; }
-.visibility-page :is(.coverage-card, .process-card) h3 { font-size: 1.05rem; margin-bottom: 6px; }
-.visibility-page .order-panel { scroll-margin-top: 95px; padding: clamp(16px, 3vw, 30px); }
-.visibility-page .order-panel iframe { width: 100%; display: block; border: 0; }
-.visibility-page .order-help { font-size: .875rem; }
-.visibility-page .process-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.visibility-page main > .order-process { padding-bottom: 40px; }
-.visibility-page main > .draft-hero { min-height: clamp(410px, 45vw, 620px); }
-@media (max-width: 900px) {
-  .visibility-page .order-layout { grid-template-columns: minmax(0, 1fr); }
-  .visibility-page .order-panel { grid-row: 1; }
-}
-@media (max-width: 700px) {
-  .visibility-page main > .draft-hero { min-height: 0; }
-  .visibility-page .process-grid { grid-template-columns: minmax(0, 1fr); }
-}
-@media (max-width: 450px) {
-  .visibility-page .coverage-grid { grid-template-columns: minmax(0, 1fr); }
-}
+.visibility-page .check-section { display: grid; gap: 20px; }
+.visibility-page .check-section h2 { margin: 4px 0 0; }
+.visibility-page .check-section .intro { max-width: 720px; }
+.visibility-page .check-section .intro p { margin: 8px 0 0; }
+.visibility-page .coverage-grid, .visibility-page .process-grid, .visibility-page .sample-grid { display: grid; gap: 16px; }
+.visibility-page .coverage-grid, .visibility-page .process-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.visibility-page .sample-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.visibility-page :is(.coverage-card, .process-card) { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: clamp(18px, 2.2vw, 26px); box-shadow: 0 5px 18px #06243b0a; min-width: 0; }
+.visibility-page .coverage-card { border-top: 3px solid #72a75c; }
+.visibility-page .coverage-card:last-child { grid-column: 1 / -1; background: #f2f8ef; border-color: #9ac78a; }
+.visibility-page :is(.coverage-card, .process-card) h3 { font-size: 1.12rem; line-height: 1.35; margin: 0 0 8px; }
+.visibility-page :is(.coverage-card, .process-card) p { margin: 0; }
+.visibility-page .process-card p + p { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+.visibility-page .order-panel { scroll-margin-top: 95px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 28px; background: #f2f8ef; border: 1px solid #a5c998; border-radius: 16px; padding: clamp(20px, 4vw, 34px); }
+.visibility-page .order-panel > div { flex: 1 1 420px; min-width: 0; }
+.visibility-page .order-panel h2 { margin: 4px 0 7px; }
+.visibility-page .order-panel p { margin: 0; max-width: 680px; }
+.visibility-page .order-panel .wolf-button { flex-shrink: 0; text-align: center; }
+.visibility-page .report-priority { display: block; color: #286a10; font-size: .83rem; font-weight: 700; margin-bottom: 8px; }
+.visibility-page .check-section + .check-section { border-top: 1px solid var(--line); }
+@media (max-width: 850px) { .visibility-page .coverage-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 650px) { .visibility-page :is(.coverage-grid, .process-grid, .sample-grid) { grid-template-columns: minmax(0, 1fr); } .visibility-page .order-panel .wolf-button { width: 100%; } }
 </style>
 
 <meta property="og:image" content="https://mktvisibility.com/wolf-theme/assets/visibility-share.webp">
@@ -74,43 +67,39 @@
   <img src="wolf-theme/assets/hero.webp" alt="" width="1672" height="941" fetchpriority="high">
 </picture><div class="wrap"><div class="eyebrow">One-time service · Custom quote</div><h1>What do customers see when they look for your business?</h1><p class="lead">Go beyond a basic website review. We research how customers discover your business, what other sites say about you, how competitors show up, and what topics and trends could help you grow.</p><div class="actions"><a class="wolf-button" href="#order">Start Your Visibility Check</a></div></div></section>
 <div class="bar"><div class="wrap"><span>Colorado Based</span><span>Built for Small Business</span><span class="bar-pair"><span>Flexible Monthly Support</span><span class="bar-paw" aria-hidden="true"></span><span>Photography + Digital in One Place</span></span><span>No Full-Time Marketing Hire Needed</span></div></div>
-<section class="wolf-wrap order-layout" aria-label="Visibility Check details and order">
-  <div class="coverage">
-    <div class="eyebrow">What’s included</div>
-    <h2>See where your business stands online.</h2>
-    <div class="coverage-grid">
-      <article class="coverage-card"><img src="wolf-theme/assets/website.webp" alt="" width="190" height="48" loading="lazy"><h3>Website and search presence</h3><p>See what customers find in search and how your website and social profiles present your business.</p></article>
-      <article class="coverage-card"><img src="wolf-theme/assets/profile.webp" alt="" width="190" height="48" loading="lazy"><h3>Links, listings and mentions</h3><p>Find public listings and mentions and check whether your business details are accurate.</p></article>
-      <article class="coverage-card"><img src="wolf-theme/assets/visibility.webp" alt="" width="190" height="48" loading="lazy"><h3>Competitor research</h3><p>See how nearby or relevant competitors appear online, what customers say about them, and where you could stand out.</p></article>
-      <article class="coverage-card"><img src="wolf-theme/assets/visibility.webp" alt="" width="190" height="48" loading="lazy"><h3>Industry trends</h3><p>Identify seasonal opportunities and topics your customers may be looking for.</p></article>
-      <article class="coverage-card"><img src="wolf-theme/assets/content.webp" alt="" width="190" height="48" loading="lazy"><h3>Content recommendations</h3><p>Get ideas for website updates, social posts, and upcoming promotions.</p></article>
-      <article class="coverage-card"><img src="wolf-theme/assets/social.webp" alt="" width="190" height="48" loading="lazy"><h3>Google Alerts setup</h3><p>Learn how to track newly indexed web mentions of your business and relevant topics.</p></article>
-      <article class="coverage-card"><img src="wolf-theme/assets/accountability.webp" alt="" width="190" height="48" loading="lazy"><h3>Prioritized action plan</h3><p>Get a report that shows what we found and what to tackle first, based on the public information available.</p></article>
-    </div>
-  </div>
+<section class="wolf-wrap check-section" aria-labelledby="quote-heading">
   <div class="order-panel" id="order">
-    <div class="eyebrow">One-time service · Custom quote</div>
-    <h2>Request a Visibility Check quote</h2>
-    <p>Tell us about your business and what you’d like reviewed. We’ll confirm the scope, quote and timing before work begins.</p>
+    <div><div class="eyebrow">One-time service · Custom quote</div>
+      <h2 id="quote-heading">Request a Visibility Check quote</h2>
+      <p>Tell us about your business and what you’d like reviewed. We’ll confirm the scope, quote and timing before work begins.</p></div>
     <a class="wolf-button" href="/contact.html#contact-form">Request a Quote</a>
   </div>
-</section>
-<section class="wolf-wrap" aria-labelledby="sample-findings">
-  <div class="eyebrow">Illustrative report sample</div>
-  <h2 id="sample-findings">See what a recommendation looks like.</h2>
-  <div class="process-grid">
-    <article class="process-card"><h3>Correct an old address · High priority</h3><p>One local directory shows a previous address. Customers could go to the wrong location.</p><p><strong>Next step</strong> Update the directory listing and check that the current address matches on the website and key profiles.</p></article>
-    <article class="process-card"><h3>Make booking easier · Medium priority</h3><p>The service page explains what’s offered, but the booking link is hard to find on a phone.</p><p><strong>Next step</strong> Add a clear booking button beside the main service description and test it on mobile.</p></article>
+  <div class="intro"><h2>What we review</h2><p>Understand how customers find your business today and where you can improve.</p></div>
+  <div class="coverage-grid">
+      <article class="coverage-card"><h3>Website and search presence</h3><p>See what customers find in search and how your website and social profiles present your business.</p></article>
+      <article class="coverage-card"><h3>Links, listings and mentions</h3><p>Find public listings and mentions and check whether your business details are accurate.</p></article>
+      <article class="coverage-card"><h3>Competitor research</h3><p>See how nearby or relevant competitors appear online, what customers say about them, and where you could stand out.</p></article>
+      <article class="coverage-card"><h3>Industry trends</h3><p>Identify seasonal opportunities and topics your customers may be looking for.</p></article>
+      <article class="coverage-card"><h3>Content recommendations</h3><p>Get ideas for website updates, social posts, and upcoming promotions.</p></article>
+      <article class="coverage-card"><h3>Google Alerts setup</h3><p>Learn how to track newly indexed web mentions of your business and relevant topics.</p></article>
+      <article class="coverage-card"><h3>Prioritized action plan</h3><p>Get a report that shows what we found and what to tackle first, based on the public information available.</p></article>
   </div>
 </section>
-<section class="wolf-wrap order-process" aria-labelledby="visibility-process">
-  <div class="eyebrow">What happens next</div>
-  <h2 id="visibility-process">From business details to a practical report.</h2>
-  <div class="process-grid">
-    <article class="process-card"><h3>1. Send your business details</h3><p>Tell us what you do, where you serve customers, and what you’d like us to look at.</p></article>
-    <article class="process-card"><h3>2. Review your quote</h3><p>We’ll confirm what the review covers, what it costs and when it can be delivered.</p></article>
-    <article class="process-card"><h3>3. Get your report by email</h3><p>See what customers find, where you can improve, and which steps are worth taking first.</p></article>
+<section class="wolf-wrap check-section" aria-labelledby="sample-findings">
+  <div class="intro"><h2 id="sample-findings">What your report could reveal</h2><p>Illustrative examples of the recommendations you may receive.</p></div>
+  <div class="sample-grid">
+      <article class="process-card"><span class="report-priority">High priority</span><h3>Correct an old address</h3><p>One local directory shows a previous address. Customers could go to the wrong location.</p><p><strong>Next step</strong> Update the directory listing and check that the current address matches on the website and key profiles.</p></article>
+      <article class="process-card"><span class="report-priority">Medium priority</span><h3>Make booking easier</h3><p>The service page explains what’s offered, but the booking link is hard to find on a phone.</p><p><strong>Next step</strong> Add a clear booking button beside the main service description and test it on mobile.</p></article>
   </div>
+</section>
+<section class="wolf-wrap check-section" aria-labelledby="visibility-process">
+  <div class="intro"><h2 id="visibility-process">How it works</h2></div>
+  <div class="process-grid">
+      <article class="process-card"><h3>1. Send your business details</h3><p>Tell us what you do, where you serve customers, and what you’d like us to look at.</p></article>
+      <article class="process-card"><h3>2. Review your quote</h3><p>We’ll confirm what the review covers, what it costs and when it can be delivered.</p></article>
+      <article class="process-card"><h3>3. Get your report by email</h3><p>See what customers find, where you can improve, and which steps are worth taking first.</p></article>
+  </div>
+  <div class="actions"><a class="wolf-button" href="/contact.html#contact-form">Request a Visibility Check Quote</a></div>
 </section>
 </main>
 
