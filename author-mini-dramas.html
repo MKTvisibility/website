@@ -18,6 +18,12 @@
 <script defer src="wolf-theme/navigation.js?v=20261227-brand-refresh"></script>
 
 <link rel="stylesheet" href="assets/author-upright-scene.css?v=20261227-upright-1">
+<style>
+  /* Three distinct author options with comfortable card widths on every screen. */
+  #options .author-option-grid{grid-template-columns:1fr}
+  #options .author-option .button{width:100%;max-width:100%;white-space:normal;text-align:center}
+  @media(min-width:1100px){#options .author-option-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
 </head>
 <body class="wolf-site wolf-author">
 <header class="wolf-header">
@@ -58,10 +64,22 @@
   </section>
   <section id="options" class="section author-options">
     <div class="wrap">
-      <div class="section-heading"><div><h2>Two ways to create your mini-drama</h2></div><p>Design a teaser for your book launch, website, social media or author profile.</p></div>
+      <div class="section-heading"><div><h2>Three ways to bring your book to life</h2></div><p>Share your finished video, get personalized guidance or have us create a custom mini-drama for your book.</p></div>
       <div class="author-option-grid">
         <article class="author-option">
-          <h3>Bring Your Own or Have Us Help You Get Started - Consulting</h3>
+          <h3>Bring your own video</h3>
+          <div class="price">Free</div>
+          <p><strong>Free video on your author profile</strong></p>
+          <p>Already have a book trailer or mini-drama? Let readers discover your story through your own video on your free author listing in the Loving Colorado community network.</p>
+          <ul>
+            <li>Upload your video to your own YouTube channel.</li>
+            <li>Set the video to public and share the link with us.</li>
+            <li>We'll embed it in your author profile at no cost.</li>
+          </ul>
+          <a class="button intro-outline" href="/contact.html#contact-form">Share your video</a>
+        </article>
+        <article class="author-option">
+          <h3>Create your own with AI consulting</h3>
           <div class="price">$149 <span>per hour</span></div>
           <p><strong>One-hour minimum</strong></p>
           <p>Want to learn how to turn your own writing into a mini-drama? Take the creative lead and use AI-assisted video tools to tell your story.</p>
@@ -100,7 +118,7 @@
         <li><h3>Build the scenes</h3><p>We develop the script, generate the visuals and assemble the dialogue, narration and edit.</p></li>
         <li><h3>Review the video</h3><p>You review the production before finalizing the promotional video within the agreed project scope.</p></li>
       </ol>
-      <p class="note">AI-assisted production is iterative, and character consistency, action and complex scenes may require additional work. Authors must have permission to use any supplied material. A free author or business listing through our community network is separate from this optional paid service.</p>
+      <p class="note">AI-assisted production is iterative, and character consistency, action and complex scenes may require additional work. Authors must have permission to use any supplied material. Free video listings through our community network are separate from optional paid consulting and video production.</p>
     </div>
   </section>
   <section id="author-contact" class="contact">
