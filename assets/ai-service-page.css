@@ -30,7 +30,7 @@
 .ai-page .ai-benefits .service-card img{aspect-ratio:16/9}
 .ai-page .ai-close{background:#7dca45;color:var(--navy)}
 .ai-page .ai-close .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:18px 35px}
-.ai-page .ai-close h2{margin:5px 0 8px;color:var(--navy)}.ai-page .ai-close h2::after{filter:brightness(0)}.ai-page .ai-close .eyebrow{color:var(--navy)}.ai-page .ai-close .button{background:var(--red);border-color:white}.ai-page .ai-close .button:hover{background:#a30c17}
+.ai-page .ai-close h2{margin:5px 0 8px;color:var(--navy)}.ai-page .ai-close h2::after{filter:brightness(0)}.ai-page .ai-close .eyebrow{color:var(--navy)}.ai-page .ai-close .button{background:#092b40;color:#fff;border-color:#092b40}.ai-page .ai-close .button:hover{background:#15485f;border-color:#15485f}
 .ai-page .ai-close p:not(.eyebrow){color:var(--navy);max-width:90ch}
 @media(max-width:760px){
  .ai-page .ai-lead .wrap,.ai-page .ai-human .wrap,.ai-page .ai-difference .wrap,.ai-page .ai-close .wrap,.ai-page .ai-human-copy{grid-template-columns:1fr;gap:15px}
