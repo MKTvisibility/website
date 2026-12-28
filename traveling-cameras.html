@@ -68,16 +68,17 @@ footer{background:var(--navy);color:#e6eff2;padding:32px 0}.footer-grid{display:
 .traveling-intro .hero-top{grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,2.2vw,32px);align-items:center}
 .traveling-intro .hero-text p{max-width:none}
 #businesses{padding-top:clamp(26px,3vw,44px)}
-#businesses .section-heading,#connect .section-heading{display:block;text-align:center;margin-bottom:24px}
-#businesses .section-heading h2,#connect .section-heading h2{font-size:clamp(30px,3.3vw,46px);text-wrap:balance}
-#businesses .section-heading h2::after,#connect .section-heading h2::after{margin-inline:auto;background-position:center}
-#businesses .section-heading p:not(.eyebrow),#connect .section-heading p:not(.eyebrow){max-width:none;text-wrap:pretty;margin:0 auto}
+#businesses .section-heading,#connect .section-heading{display:grid;grid-template-columns:fit-content(64%) minmax(0,1fr);align-items:center;gap:clamp(15px,2vw,28px);text-align:left;margin-bottom:24px}
+#businesses .section-heading>div,#connect .section-heading>div{min-width:0}
+#businesses .section-heading h2,#connect .section-heading h2{font-size:clamp(30px,3.3vw,46px);text-wrap:normal}
+#businesses .section-heading h2::after,#connect .section-heading h2::after{margin-inline:0;background-position:left center}
+#businesses .section-heading p:not(.eyebrow),#connect .section-heading p:not(.eyebrow){max-width:60ch;min-width:0;text-wrap:pretty;margin:0;padding-bottom:0}
 .details p{flex:1 1 0;min-width:0;max-width:none}
 .forms-grid{align-items:stretch}
 .quote-column{min-width:0;display:flex;flex-direction:column;gap:clamp(18px,2vw,26px)}
 .quote-photo{position:relative;flex:1;min-height:220px;overflow:hidden;border-radius:10px;box-shadow:0 6px 17px #092b4012}
 .quote-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
-@media(max-width:760px){.traveling-intro .hero-top{grid-template-columns:1fr;gap:12px}.details p{flex:1 1 100%}#businesses .section-heading,#connect .section-heading{text-align:center}.quote-photo{flex:none;aspect-ratio:4/3;min-height:0}.quote-column{gap:18px}}
+@media(max-width:760px){.traveling-intro .hero-top{grid-template-columns:1fr;gap:12px}.details p{flex:1 1 100%}#businesses .section-heading,#connect .section-heading{grid-template-columns:1fr;gap:10px;text-align:left}.quote-photo{flex:none;aspect-ratio:4/3;min-height:0}.quote-column{gap:18px}}
 
 /* Pale teal business-services band; keep the three-step process on white. */
 #businesses{background:#e9f7f8;padding-bottom:clamp(24px,3vw,38px)}
