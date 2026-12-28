@@ -60,3 +60,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-28 — Added the approved homepage green contact band and navy CTA button to the shared MKT footer. The existing footer links, wordmark and legal text remain unchanged; the homepage retains its contact anchor without duplicate content. Shared footer JavaScript syntax and mocked initialization checks passed.
 
 2026-12-28 — Removed the redundant closing MKT approach/contact section from the AI & Automation page; the standard shared contact footer now follows the benefits cards. All other page content remains unchanged.
+
+2026-12-28 — Restored AI & Automation's original “Use the tools. Keep the human part.” closing section at the owner's direction. AI & Automation and For Authors now opt out of the generic green contact band while retaining their original tailored sections and shared navy footer.
