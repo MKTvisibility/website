@@ -54,3 +54,5 @@ Replace this short handoff after meaningful work with date, scope, affected path
 
 ## 2026-12-28 — direct destination links
 - Updated verified legacy navigation and search aliases to the final live destinations. Preserve historical redirects for shared links.
+
+- 2026-12-28: Point legacy town/profile and search links at confirmed direct destinations; preserve legacy redirects for previously shared URLs.
