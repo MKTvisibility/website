@@ -43,6 +43,17 @@
 .review-attribution .review-source{font-size:13px;margin-top:10px}
 @media(max-width:760px){.review-card-grid{grid-template-columns:1fr}.google-review-card{padding:25px 20px}}
 </style>
+
+<style>
+/* Keep the full panoramic Traveling Cameras photo visible at every screen size. */
+#traveling-cameras{grid-template-columns:minmax(0,58fr) minmax(0,42fr);min-height:0;align-items:center}
+#traveling-cameras>img{width:100%;height:auto;max-height:none;aspect-ratio:1448/362;object-fit:contain;object-position:center;align-self:center}
+#traveling-cameras .travel-copy{min-width:0;padding:clamp(14px,1.5vw,24px) clamp(18px,2.5vw,42px)}
+#traveling-cameras .travel-copy h2{font-size:clamp(25px,2.35vw,36px)}
+#traveling-cameras .travel-copy p:not(.eyebrow){margin-top:8px;font-size:clamp(15px,1.1vw,17px)}
+#traveling-cameras .travel-links{margin-top:10px;gap:8px 16px;font-size:15px}
+@media(max-width:760px){#traveling-cameras{grid-template-columns:minmax(0,1fr)}#traveling-cameras .travel-copy{padding:18px 19px 24px}}
+</style>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
