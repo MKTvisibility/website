@@ -27,4 +27,4 @@ Replace this short handoff after meaningful work with date, scope, affected path
 
 2026-12-27 — Homepage spacing, author-service link and footer order adjusted in index.html only. Book mockup and author service page retained; verify rendered desktop and mobile layout after deployment.
 
-2026-12-27 — Added branded confirmation page using shared homepage styles/navigation/footer. Claim upload verified in Tally based on completed submission with attachment. Verify public thank-you URL before enabling claim redirect, then perform a labeled submission test. Contact/career variants are available; career form switch remains contingent on successful upload test.
+2026-12-27 — Added branded form-confirmation.html, preserving the existing coffee thank-you page, using shared homepage styles/navigation/footer. Claim upload verified in Tally based on completed submission with attachment. Verify public thank-you URL before enabling claim redirect, then perform a labeled submission test. Contact/career variants are available; career form switch remains contingent on successful upload test.
