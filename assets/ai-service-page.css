@@ -28,10 +28,10 @@
 .ai-page .ai-benefits .service-grid{margin-top:20px}
 .ai-page .ai-benefits .service-card{display:flex;flex-direction:column}
 .ai-page .ai-benefits .service-card img{aspect-ratio:16/9}
-.ai-page .ai-close{background:#d9f1f3}
+.ai-page .ai-close{background:var(--teal);color:white}
 .ai-page .ai-close .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:18px 35px}
-.ai-page .ai-close h2{margin:5px 0 8px}
-.ai-page .ai-close p:not(.eyebrow){color:#263d4b;max-width:90ch}
+.ai-page .ai-close h2{margin:5px 0 8px;color:white}.ai-page .ai-close h2::after{filter:brightness(0) invert(1)}.ai-page .ai-close .eyebrow{color:white}.ai-page .ai-close .button{background:var(--red);border-color:white}.ai-page .ai-close .button:hover{background:#a30c17}
+.ai-page .ai-close p:not(.eyebrow){color:white;max-width:90ch}
 @media(max-width:760px){
  .ai-page .ai-lead .wrap,.ai-page .ai-human .wrap,.ai-page .ai-difference .wrap,.ai-page .ai-close .wrap,.ai-page .ai-human-copy{grid-template-columns:1fr;gap:15px}
  .ai-page .ai-benefits .service-grid{grid-template-columns:1fr}
