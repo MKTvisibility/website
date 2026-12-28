@@ -28,3 +28,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-27 — Added a branded, noindex confirmation page at form-confirmation.html. It supports claim, contact and career confirmation wording without putting respondent details in the URL. Claim submission with an attachment verified in Tally; redirect activation follows public page verification.
 
 2026-12-27 — Corrected the company name to The Traveling Cameras in navigation, public service/career copy, confirmation page, and attribution label. Preserved existing URLs and form references.
+
+2026-12-27 — Switched Careers and The Traveling Cameras creator application embeds to the verified shared Careers & Creator Network form after a completed user submission with a stored PDF and email notification. Added fallback links and distinct CTA attribution. Historical forms and submissions remain open and intact.

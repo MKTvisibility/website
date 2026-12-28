@@ -30,3 +30,5 @@ Replace this short handoff after meaningful work with date, scope, affected path
 2026-12-27 — Added branded form-confirmation.html, preserving the existing coffee thank-you page, using shared homepage styles/navigation/footer. Claim upload verified in Tally based on completed submission with attachment. Verify public thank-you URL before enabling claim redirect, then perform a labeled submission test. Contact/career variants are available; career form switch remains contingent on successful upload test.
 
 2026-12-27 — Audited active website HTML and JavaScript for the singular brand name; corrected matching public copy and shared navigation, keeping all page routes and embed IDs. Verify deployment.
+
+2026-12-27 — Owner tested Claim and Careers uploads; both stored attachments and notifications. Careers and Traveling Cameras now use shared dblqlq application; all master forms have branded completion redirects. Prior forms remain published. Verify deployment and embedded rendering.

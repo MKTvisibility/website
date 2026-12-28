@@ -53,14 +53,14 @@
     document.querySelectorAll('a[href]').forEach(annotate);
     const query = new URLSearchParams(location.search);
     const source = safePath(query.get('source_page'));
-    const label = safeLabel(query.get('source_link')) || (location.pathname === '/traveling-cameras.html' ? 'Traveling Cameras project quote' : 'Direct form page');
+    const label = safeLabel(query.get('source_link'));
     document.querySelectorAll('iframe[src], a[href]').forEach(el => {
       const key = el.tagName === 'IFRAME' ? 'src' : 'href';
       try {
         const url = new URL(el.getAttribute(key), location.href);
         if (url.hostname !== 'tally.so' || !newIds.has(url.pathname.split('/').pop())) return;
         url.searchParams.set('source_page', source);
-        url.searchParams.set('source_link', label);
+        url.searchParams.set('source_link', label || (location.pathname === '/traveling-cameras.html' ? (url.pathname.endsWith('/dblqlq') ? 'Traveling Cameras creator application' : 'Traveling Cameras project quote') : 'Direct form page'));
         if (el.getAttribute(key) !== url.href) el.setAttribute(key,url.href);
       } catch {}
     });

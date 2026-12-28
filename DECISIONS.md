@@ -20,3 +20,5 @@ Public, durable technical decisions only. For each new entry record date, decisi
 2026-12-27 — Use the website's approved branded confirmation page for Tally completion redirects. Only pass a fixed form-type identifier; never pass submission details or uploaded-file links in URLs. Keep all existing forms/submissions intact.
 
 2026-12-27 — The official brand name is The Traveling Cameras (plural). Preserve existing traveling-cameras.html routes and use the corrected name in public copy and form labels.
+
+2026-12-27 — Use three master Tally forms across the four public form-bearing pages: general contact, business claim and careers/creator application. The Traveling Cameras page embeds the shared contact and career forms. Keep earlier forms and submissions intact.
