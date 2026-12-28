@@ -14,3 +14,5 @@ Public, durable technical decisions only. For each new entry record date, decisi
 2026-12-27 — Traveling Cameras has its own landing page with separate project quote and creator application embeds in the existing Tally workspace. Existing homepage section remains as an introduction; internal navigation and calls to action use the new page and its section anchors.
 
 2026-12-27 — Use the approved horizontal MKT Visibility identity (navy MKT monogram with integrated green rising arrow, teal separator, serif Visibility with green underline) in active navigation. Keep the compact navigation proportions; preserve the original approved artwork and display only the logo via a responsive CSS crop in assets/banner-shadow.css.
+
+2026-12-27 — Contact and Claim Your Business each use one shared Tally form. The Traveling Camera project quote uses the Contact form on its own page. Keep all historical forms/submissions intact. Continue using existing career/creator forms until the consolidated replacement passes an upload and submission test. Record only source page and CTA label for new forms.
