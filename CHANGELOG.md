@@ -56,3 +56,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - 2026-12-28: Point legacy town/profile and search links at confirmed direct destinations; preserve legacy redirects for previously shared URLs.
 
 2026-12-28 — Removed the blog and 18 articles from shared navigation and HTML/XML sitemaps. Preserved all 19 blog pages at original paths; source link scan and XML parsing passed.
+
+2026-12-28 — Added the approved homepage green contact band and navy CTA button to the shared MKT footer. The existing footer links, wordmark and legal text remain unchanged; the homepage retains its contact anchor without duplicate content. Shared footer JavaScript syntax and mocked initialization checks passed.
