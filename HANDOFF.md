@@ -46,3 +46,5 @@ Replace this short handoff after meaningful work with date, scope, affected path
 2026-12-28 — Masthead consistency: assets/page-masthead.css, assets/ai-service-page.css, assets/town-network.css, 26 public HTML pages, and three WebP assets. AI page has new layout and image; public service pages and article headers use subject-relevant existing assets. The town stylesheet supplies one illustrative community-network panorama across town landing pages, not verified individual town photography. Source checked for asset paths, unchanged form iframes and original comparison rows; desktop/mobile visual and deployment checks follow.
 
 2026-12-28 — Direct town masthead image URLs and stylesheet cache version updated across all 369 pages; AI introduction photo height and alignment corrected. Browser desktop review identified and prompted these fixes; recheck updated public pages after deployment.
+
+2026-12-28 — About masthead uses two new optimized square WebP assets in assets/mkt-home/; the team portrait remains in the company story. Source and image dimensions inspected; verify deployed desktop and mobile crops.
