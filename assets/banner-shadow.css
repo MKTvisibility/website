@@ -146,3 +146,13 @@ body.wolf-site header.wolf-header a.wolf-logo .mkt-approved-logo > img {
 @media(max-width:400px) {
   .mkt-approved-logo {height:29px}
 }
+
+/* Shared Loving Colorado title motif: curved teal stroke underneath major titles. */
+main :is(h1,h2):not(.book-title)::after {
+  content:"";display:block;width:min(100%,162px);height:12px;
+  margin:8px 0 13px;background:url("/assets/section-sweep.svg") left center/contain no-repeat;
+  border:0;border-radius:0;transform:none;
+}
+main .review-section-heading h2::after,
+main .center h2::after,
+main .centered :is(h1,h2)::after {margin-inline:auto;background-position:center}
