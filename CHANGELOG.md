@@ -12,3 +12,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-26 — Updated the author page's desktop open-book layout to size against the viewport height below navigation; retained normal-flow mobile and short-screen layout. Updated the stylesheet cache key. Source checked; browser rendering still requires verification.
 
 2026-12-27 — Rebuilt the homepage around the owner-approved Colorado marketing mockup, including original mockup photo crops, responsive navigation, service overview, community sites, Traveling Cameras and the open-book author video. Contact page, pricing, existing author page and other public pages unchanged. Validated HTML anchors and external-link attributes; live rendering and deployment remain to verify.
+
+2026-12-27 — Added the approved `traveling-cameras.html` service and creator-network page, two separate Tally forms, navigation/CTA destinations and sitemap entries. Preserved image aspect ratio, shared analytics, and external-link policy. Source and published form configuration checked; public deployment and responsive browser checks follow.
