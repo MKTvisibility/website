@@ -46,7 +46,7 @@ if (document.body.classList.contains('wolf-site') && links) {
   const footer=document.querySelector('.draft-footer-links');
   const firstRow=footer?.querySelector('.draft-footer-row')||footer;
   if(firstRow){
-    const extra=[['Our Network','/#network'],['The Traveling Camera','/traveling-cameras.html'],['AI & Automation','/ai-and-automation.html'],['Blog','/blog.html'],['FAQ','/#faq'],['MKT Colorado','https://mktcolorado.com/'],['Free directory listing','/claim-your-business.html#claim-listing']];
+    const extra=[['Careers','/careers.html'],['Our Network','/#network'],['The Traveling Camera','/traveling-cameras.html'],['AI & Automation','/ai-and-automation.html'],['Blog','/blog.html'],['FAQ','/#faq'],['MKT Colorado','https://mktcolorado.com/'],['Free directory listing','/claim-your-business.html#claim-listing']];
     for(const [label,href] of extra){
       const absolute=new URL(href,location.origin);
       if([...footer.querySelectorAll('a')].some(a=>a.href===absolute.href))continue;

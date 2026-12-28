@@ -16,3 +16,5 @@ Replace this short handoff after meaningful work with date, scope, affected path
 2026-12-27 — Homepage redesign: `index.html`, `mkt-home.css`, and eleven WebP assets under `assets/mkt-home/`. Kept contact form, author page, analytics and pricing files untouched. Services and monthly support cards link to existing sections/contact pending finalized service and pricing page. Source checked for duplicate IDs, anchors and external-link attributes; live rendering pending.
 
 2026-12-27 — Traveling Cameras: approved standalone page, existing assets, Tally quote and creator application forms, sitewide shared navigation and footer link updates, and sitemap entries. Forms published; no paid features added. Source verified; verify public page, responsive layouts and actual inquiry delivery after deployment.
+
+2026-12-27 — Careers page and dedicated published application form; restored The Traveling Camera business services and removed the shortcut cards. Updated footer navigation and sitemaps. Source reviewed; verify live rendering and form embed after deployment. No application test submitted.
