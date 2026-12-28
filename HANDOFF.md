@@ -20,3 +20,5 @@ Replace this short handoff after meaningful work with date, scope, affected path
 2026-12-27 — Careers page and dedicated published application form; restored The Traveling Camera business services and removed the shortcut cards. Updated footer navigation and sitemaps. Source reviewed; verify live rendering and form embed after deployment. No application test submitted.
 
 2026-12-27 — Claim profile CTA now appears next to the homepage Colorado network introduction, stacking on narrow screens. Main navigation no longer includes the claim link; existing claim page, forms and footer links are unchanged. Verify live deployment and mobile layout.
+
+2026-12-27 — Approved horizontal navigation logo on the 42 active pages: assets/mkt-home/approved-horizontal-logo.png and assets/banner-shadow.css. Source diff confirms other page content/anchors/forms/analytics unchanged, including the Traveling Camera forms. Original artwork size 1752 × 897; CSS crop verified against logo ink bounds. Local browser binary unavailable; check deployed desktop and mobile rendering.

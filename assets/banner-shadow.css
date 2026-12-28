@@ -101,61 +101,48 @@ body:has(main > .blog-article) .wolf-header {
   }
 }
 
-/* Accessible live-text brand, with the green rising arrow and growth bars
-   drawn from the original MKT Visibility logo motif. */
-header.site-head a.brand,
-body.wolf-site header.wolf-header a.wolf-logo {
-  display:inline-flex;
-  flex:0 0 auto;
-  align-items:center;
-  gap:7px;
-  color:#092b40;
-  text-decoration:none;
-  white-space:nowrap;
-}
-header.site-head .mkt-wordmark,
-body.wolf-site header.wolf-header .mkt-wordmark {
-  font:800 38px/1 Arial,Helvetica,sans-serif;
-  letter-spacing:-.045em;
-  white-space:nowrap;
-}
-.mkt-growth-mark {
-  display:inline-block;
-  position:relative;
-  flex:0 0 26px;
-  width:26px;
-  height:32px;
-}
-.mkt-growth-mark::before,
-.mkt-growth-mark::after {
-  content:"";
-  position:absolute;
-  inset:0;
-  pointer-events:none;
-}
-.mkt-growth-mark::before {
-  background:#38851f;
-  clip-path:polygon(0 82%, 63% 19%, 54% 12%, 100% 0, 89% 34%, 80% 27%, 5% 88%);
-}
-.mkt-growth-mark::after {
-  background:linear-gradient(90deg,transparent 0 7%,#38851f 7% 25%,transparent 25% 31%,#38851f 31% 48%,transparent 48% 54%,#38851f 54% 78%,transparent 78%);
-  clip-path:polygon(7% 96%, 78% 38%, 78% 100%, 7% 100%);
-}
-@media(max-width:1180px) {
-  header.site-head .mkt-wordmark,
-  body.wolf-site header.wolf-header .mkt-wordmark {font-size:30px}
-  .mkt-growth-mark {flex-basis:22px;width:22px;height:26px}
-}
-
-/* Let the wordmark glyphs fill the height of the arrow without increasing the header. */
+/* Tighter link spacing on narrower desktop widths. */
 @media(min-width:1181px) and (max-width:1370px) {
   header.site-head nav.mast-nav .main-links,
   body.wolf-site header.wolf-header .wolf-links {gap:14px}
   header.site-head .main-links > a + a:not(.button)::before,
   body.wolf-site header.wolf-header .wolf-links > a + a:not(.wolf-button):not([href="/claim-your-business.html"])::before {left:-8px}
 }
+
+/* Approved horizontal wordmark. The original approved artwork is displayed
+   non-destructively in a tightly bounded viewport to preserve its exact design. */
+header.site-head a.brand,
+body.wolf-site header.wolf-header a.wolf-logo {
+  display:inline-flex;
+  flex:0 0 auto;
+  align-items:center;
+  text-decoration:none;
+}
+.mkt-approved-logo {
+  display:block;
+  position:relative;
+  flex:none;
+  overflow:hidden;
+  height:34px;
+  width:auto;
+  aspect-ratio:1554 / 250;
+}
+header.site-head a.brand .mkt-approved-logo > img,
+body.wolf-site header.wolf-header a.wolf-logo .mkt-approved-logo > img {
+  position:absolute;
+  display:block;
+  width:112.7413%;
+  height:auto;
+  max-width:none;
+  max-height:none;
+  left:-7.2072%;
+  top:-168%;
+  object-fit:fill;
+  margin:0;
+}
+@media(max-width:1180px) {
+  .mkt-approved-logo {height:32px}
+}
 @media(max-width:400px) {
-  header.site-head .mkt-wordmark,
-  body.wolf-site header.wolf-header .mkt-wordmark {font-size:26px}
-  .mkt-growth-mark {flex-basis:20px;width:20px;height:23px}
+  .mkt-approved-logo {height:29px}
 }

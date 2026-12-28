@@ -18,3 +18,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-27 — Restored the business services section on `traveling-cameras.html` and removed only the two audience shortcut cards. Added `careers.html`, the photography/videography application form, footer links and sitemap entries. Preserved existing quote and creator forms, analytics and responsive navigation. Source and form configuration checked; deployment verification pending.
 
 2026-12-27 — Moved the claim-profile CTA from the main navigation into the homepage Colorado community network introduction; preserved its destination, footer links and responsive layout. Updated standalone and shared navigation. Source reviewed; live deployment and rendering follow.
+
+2026-12-27 — Replaced the live-text navigation wordmark with the approved horizontal MKT Visibility artwork across 42 active HTML pages. Shared crop CSS preserves the compact desktop navigation and responsive menu; changed only logo markup and cache key. Source diff and exact asset dimensions verified; browser render and deployment remain to check.
