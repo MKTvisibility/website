@@ -52,6 +52,14 @@
 </style>
 
 <link rel="stylesheet" href="/assets/banner-shadow.css?v=20261227-title-sweep">
+<style>
+/* Compact, distinct closing call-to-action. */
+.contact-band#contact{background:#d9f1f3;color:var(--navy);padding:clamp(18px,1.8vw,26px) 0}
+.contact-band#contact h2{color:var(--navy)}
+.contact-band#contact p{color:var(--ink);margin-top:4px}
+.contact-band#contact .wrap{gap:12px 24px}
+@media(max-width:760px){.contact-band#contact .wrap{gap:14px}}
+</style>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -133,7 +141,7 @@
 </div></details></div></section>
 <section class="contact-band" id="contact"><div class="wrap"><div><h2>Let's talk about your business.</h2><p>Tell us what you're working on and how MKT Visibility can help you get more visibility.</p></div><a class="button red" href="/contact.html#contact-form" >Contact MKT Visibility</a></div></section>
 </main>
-<footer id="mkt-shared-footer" class="mkt-shared-footer"><noscript><p><strong>MKT VISIBILITY</strong> — We Keep Your Business Visible.</p><nav aria-label="Footer navigation"><a href="/">Home</a> · <a href="/#services">Services</a> · <a href="/about.html">About</a> · <a href="/contact.html#contact-form">Contact</a> · <a href="/sitemap.html">Site Map</a></nav></noscript></footer><script defer src="/assets/site-footer.js"></script>
+<footer id="mkt-shared-footer" class="mkt-shared-footer"><noscript><p><strong>MKT VISIBILITY</strong> — We Keep Your Business Visible.</p><nav aria-label="Footer navigation"><a href="/">Home</a> · <a href="/#services">Services</a> · <a href="/about.html">About</a> · <a href="/contact.html#contact-form">Contact</a> · <a href="/sitemap.html">Site Map</a></nav></noscript></footer><script defer src="/assets/site-footer.js?v=20261227-simple-footer"></script>
 <script>
   const toggle=document.querySelector('.menu-toggle'),links=document.getElementById('main-links');
   toggle.addEventListener('click',()=>{const open=links.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open))});
