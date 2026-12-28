@@ -38,3 +38,5 @@ Replace this short handoff after meaningful work with date, scope, affected path
 2026-12-27 — About page: removed the owner-marked introductory paragraphs so the team photo and company story begin directly below Meet the Team. Source reviewed; live desktop and mobile rendering remain to verify.
 
 2026-12-27 — Claim and Careers forms published without duplicate logos; Tally readback confirmed all question IDs, upload settings, notifications and confirmation redirects unchanged. Matching panel spacing updated on claim-your-business.html, careers.html and traveling-cameras.html. Existing submissions preserved. Live desktop and mobile rendering pending.
+
+2026-12-28 — For Authors banner: author-mini-dramas.html and assets/author-journey-header.webp. The full-width 3:1 image uses intrinsic dimensions and auto height; the interactive book/video and pricing remain unchanged. Verified source and asset dimensions/hash; check live desktop/mobile rendering after deployment.

@@ -10,7 +10,7 @@
 <meta property="og:title" content="For Authors | Bring Your Book to Life | MKT Visibility">
 <meta property="og:description" content="Cinematic mini-dramas and book teasers for independent authors. Create your own or let MKT Visibility bring your story to life.">
 <meta property="og:url" content="https://mktvisibility.com/author-mini-dramas.html">
-<meta property="og:image" content="https://mktvisibility.com/assets/author-open-book.webp">
+<meta property="og:image" content="https://mktvisibility.com/assets/author-journey-header.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="wolf-theme/theme.css?v=20261227-compact-claim">
 <link rel="stylesheet" href="wolf-theme/home-backdrop.css?v=20261227-brand-refresh">
@@ -33,6 +33,10 @@
   .wolf-author main #options .section-heading h2::after{margin-inline:0;background-position:left center}
   .wolf-author main #options .section-heading>p{max-width:60ch;min-width:0;margin:0;padding-bottom:0;text-wrap:pretty}
   @media(max-width:760px){.wolf-author main #options .section-heading{grid-template-columns:1fr;gap:10px}}
+
+  /* Full-width author journey banner; preserve the entire approved image at every width. */
+  body.wolf-author main .author-journey-banner{display:block;position:relative;z-index:3;margin:0;padding:0;width:100%;line-height:0;box-shadow:0 8px 16px -7px rgba(9,43,64,.45)}
+  body.wolf-author main .author-journey-banner img{display:block;width:100%;height:auto;max-width:none;aspect-ratio:3/1;object-fit:contain;margin:0;border-radius:0}
 </style>
 <link rel="stylesheet" href="/assets/banner-shadow.css?v=20261227-title-sweep">
 </head>
@@ -57,6 +61,7 @@
   </nav>
 </header>
 <main id="top">
+  <div class="author-journey-banner"><img src="/assets/author-journey-header.webp" width="2172" height="724" alt="A novelist writes his manuscript, consults with a mini-drama filmmaker, and a reader discovers Eryndor: The Lost Song on Loving Colorado and TikTok." fetchpriority="high" decoding="async"></div>
   <section class="author-feature upright-author-section" aria-labelledby="book-heading">
     <div class="wrap author-feature-grid upright-author-scene">
       <div>
