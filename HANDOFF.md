@@ -36,3 +36,5 @@ Replace this short handoff after meaningful work with date, scope, affected path
 2026-12-27 — Contact form 5XLK26 styling: removed the duplicate cropped logo (site header retains approved branding). Contact page panel and heading spacing tightened; verify live layout and embed height.
 
 2026-12-27 — About page: removed the owner-marked introductory paragraphs so the team photo and company story begin directly below Meet the Team. Source reviewed; live desktop and mobile rendering remain to verify.
+
+2026-12-27 — Claim and Careers forms published without duplicate logos; Tally readback confirmed all question IDs, upload settings, notifications and confirmation redirects unchanged. Matching panel spacing updated on claim-your-business.html, careers.html and traveling-cameras.html. Existing submissions preserved. Live desktop and mobile rendering pending.

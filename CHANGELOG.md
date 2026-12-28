@@ -34,3 +34,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-27 — Removed duplicate cropped logo from the shared contact form; tightened contact-page heading and panel spacing and shortened initial embed height while preserving dynamic resizing, fallback link, form fields and completion redirect.
 
 2026-12-27 — Removed the marked About page introductory paragraphs and tightened the heading-to-team-photo spacing, preserving the company story, biographies and responsive photo layout.
+
+2026-12-27 — Removed duplicate Tally logos from Claim Your Business and Careers & Creator Network; compacted the claim, careers and shared creator application panels and reduced initial iframe heights while preserving responsive dynamic resizing, uploads, fallback links and confirmation redirects.
