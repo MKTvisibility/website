@@ -56,3 +56,5 @@ Replace this short handoff after meaningful work with date, scope, affected path
 - Updated verified legacy navigation and search aliases to the final live destinations. Preserve historical redirects for shared links.
 
 - 2026-12-28: Point legacy town/profile and search links at confirmed direct destinations; preserve legacy redirects for previously shared URLs.
+
+2026-12-28 — Blog temporarily unlinked from navigation and both sitemaps; 19 original blog pages unchanged. Source links and XML validated; public deployment and rendering still require verification.

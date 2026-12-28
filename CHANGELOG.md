@@ -54,3 +54,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 - Updated verified legacy navigation and search aliases to the final live destinations. Preserve historical redirects for shared links.
 
 - 2026-12-28: Point legacy town/profile and search links at confirmed direct destinations; preserve legacy redirects for previously shared URLs.
+
+2026-12-28 — Removed the blog and 18 articles from shared navigation and HTML/XML sitemaps. Preserved all 19 blog pages at original paths; source link scan and XML parsing passed.

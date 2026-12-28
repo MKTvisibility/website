@@ -34,3 +34,5 @@ Public, durable technical decisions only. For each new entry record date, decisi
 - Updated verified legacy navigation and search aliases to the final live destinations. Preserve historical redirects for shared links.
 
 - 2026-12-28: Point legacy town/profile and search links at confirmed direct destinations; preserve legacy redirects for previously shared URLs.
+
+2026-12-28 — Temporarily keep blog.html and blog/ articles unlinked from main-site navigation and both sitemaps; preserve all files, paths and content until explicitly restored.
