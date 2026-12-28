@@ -38,3 +38,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-27 — Removed duplicate Tally logos from Claim Your Business and Careers & Creator Network; compacted the claim, careers and shared creator application panels and reduced initial iframe heights while preserving responsive dynamic resizing, uploads, fallback links and confirmation redirects.
 
 2026-12-28 — Added the approved author journey panorama above the existing interactive book and mini-drama on author-mini-dramas.html, with a WebP asset, responsive uncropped display and matching social preview. Existing title, options, prices, video and navigation retained. Source, image dimensions and asset hash checked; rendered and deployed checks pending.
+
+2026-12-28 — Matched the For Authors header to the home masthead with a navy headline, diagonal photo panels, drop shadow and a separate white introductory section. Kept the approved original photo, interactive book and pricing; mobile uses the uncropped panorama below the headline.

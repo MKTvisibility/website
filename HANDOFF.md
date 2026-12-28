@@ -40,3 +40,5 @@ Replace this short handoff after meaningful work with date, scope, affected path
 2026-12-27 — Claim and Careers forms published without duplicate logos; Tally readback confirmed all question IDs, upload settings, notifications and confirmation redirects unchanged. Matching panel spacing updated on claim-your-business.html, careers.html and traveling-cameras.html. Existing submissions preserved. Live desktop and mobile rendering pending.
 
 2026-12-28 — For Authors banner: author-mini-dramas.html and assets/author-journey-header.webp. The full-width 3:1 image uses intrinsic dimensions and auto height; the interactive book/video and pricing remain unchanged. Verified source and asset dimensions/hash; check live desktop/mobile rendering after deployment.
+
+2026-12-28 — For Authors masthead and introduction revised in author-mini-dramas.html only. Three angled desktop panels use the approved WebP without modifying it; the narrow layout displays the full photograph. Preserved the featured book and video, pricing and CTAs. Source checked; verify live desktop and mobile rendering.

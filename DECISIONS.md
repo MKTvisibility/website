@@ -22,3 +22,5 @@ Public, durable technical decisions only. For each new entry record date, decisi
 2026-12-27 — The official brand name is The Traveling Cameras (plural). Preserve existing traveling-cameras.html routes and use the corrected name in public copy and form labels.
 
 2026-12-27 — Use three master Tally forms across the four public form-bearing pages: general contact, business claim and careers/creator application. The Traveling Cameras page embeds the shared contact and career forms. Keep earlier forms and submissions intact.
+
+2026-12-28 — Use the approved homepage-style navy headline and angled photographic masthead for For Authors, with a distinct white introduction before the full-width open-book feature. Page banners retain the shared bottom-edge drop shadow.
