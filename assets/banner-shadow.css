@@ -12,3 +12,91 @@ main > :is(.mast-banner, .hero, .draft-hero) + .bar {
 body:has(main > .blog-article) .wolf-header {
   box-shadow: 0 8px 15px -7px rgba(9, 43, 64, .40);
 }
+
+/* Compact, consistent site navigation; decorative strokes echo the logo's rising diagonal. */
+@media (min-width:1181px) {
+  header.site-head nav.mast-nav,
+  body.wolf-site header.wolf-header nav.wolf-wrap {
+    min-height:44px;
+    padding-block:0;
+    gap:18px;
+    flex-wrap:nowrap;
+  }
+  header.site-head .brand,
+  body.wolf-site header.wolf-header .wolf-logo {
+    display:flex;
+    align-items:center;
+    flex:0 0 auto;
+  }
+  header.site-head .brand img,
+  body.wolf-site header.wolf-header .wolf-logo img {
+    display:block;
+    width:84px;
+    height:34px;
+    max-height:34px;
+    object-fit:contain;
+    object-position:left center;
+  }
+  header.site-head nav.mast-nav .main-links,
+  body.wolf-site header.wolf-header .wolf-links {
+    flex-wrap:nowrap;
+    gap:20px;
+    align-items:center;
+    justify-content:flex-end;
+    min-width:0;
+  }
+  header.site-head .main-links > a,
+  body.wolf-site header.wolf-header .wolf-links > a {
+    position:relative;
+    display:inline-flex;
+    align-items:center;
+    min-height:40px;
+    padding:0;
+    font:700 13px/1.2 Arial,Helvetica,sans-serif;
+    white-space:nowrap;
+    flex:0 0 auto;
+  }
+  header.site-head .main-links > a + a:not(.button)::before,
+  body.wolf-site header.wolf-header .wolf-links > a + a:not(.wolf-button):not([href="/claim-your-business.html"])::before {
+    content:"";
+    position:absolute;
+    left:-11px;
+    top:50%;
+    width:2px;
+    height:10px;
+    background:#78aeb0;
+    transform:translateY(-50%) rotate(22deg);
+    border-radius:2px;
+    pointer-events:none;
+  }
+  header.site-head nav.mast-nav .main-links > a.button,
+  body.wolf-site header.wolf-header .wolf-links > a.wolf-button,
+  body.wolf-site header.wolf-header .wolf-links > a[href="/claim-your-business.html"] {
+    min-height:32px;
+    padding:6px 12px;
+    font:800 12px/1.2 Arial,Helvetica,sans-serif;
+    border-radius:5px;
+    white-space:nowrap;
+  }
+  html:has(header.site-head,header.wolf-header) {scroll-padding-top:54px}
+}
+@media(max-width:1180px) {
+  header.site-head nav.mast-nav,
+  body.wolf-site header.wolf-header nav.wolf-wrap {
+    min-height:54px;
+    padding-block:4px;
+  }
+  header.site-head .brand img,
+  body.wolf-site header.wolf-header .wolf-logo img {
+    width:96px;
+    height:40px;
+    max-height:40px;
+    object-fit:contain;
+    object-position:left center;
+  }
+  header.site-head .menu-toggle,
+  body.wolf-site header.wolf-header .wolf-menu:not([hidden]) {
+    min-height:44px;
+    padding:6px 13px;
+  }
+}
