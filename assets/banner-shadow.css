@@ -1,0 +1,14 @@
+/* Consistent bottom-edge shadow for MKT Visibility's page banners. */
+main > :is(.mast-banner, .hero, .draft-hero, .career-hero, .author-feature, .video-intro) {
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 12px 20px -9px rgba(9, 43, 64, .40);
+}
+/* Where a full-width information strip follows the banner, finish its lower edge as well. */
+main > :is(.mast-banner, .hero, .draft-hero) + .bar {
+  box-shadow: 0 10px 17px -9px rgba(9, 43, 64, .36);
+}
+/* Articles have no hero banner; keep the same visual separation at the navigation. */
+body:has(main > .blog-article) .wolf-header {
+  box-shadow: 0 8px 15px -7px rgba(9, 43, 64, .40);
+}
