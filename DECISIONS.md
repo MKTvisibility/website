@@ -29,3 +29,6 @@ Public, durable technical decisions only. For each new entry record date, decisi
 
 ## 2026-12-28 — canonical community links
 - New public navigation goes directly to verified final Loving Colorado town pages instead of legacy GitHub towns or redirect routes. Preserve legacy redirects for shared links.
+
+## 2026-12-28 — direct destination links
+- Updated verified legacy navigation and search aliases to the final live destinations. Preserve historical redirects for shared links.
