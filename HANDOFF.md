@@ -32,3 +32,5 @@ Replace this short handoff after meaningful work with date, scope, affected path
 2026-12-27 — Audited active website HTML and JavaScript for the singular brand name; corrected matching public copy and shared navigation, keeping all page routes and embed IDs. Verify deployment.
 
 2026-12-27 — Owner tested Claim and Careers uploads; both stored attachments and notifications. Careers and Traveling Cameras now use shared dblqlq application; all master forms have branded completion redirects. Prior forms remain published. Verify deployment and embedded rendering.
+
+2026-12-27 — Contact form 5XLK26 styling: removed the duplicate cropped logo (site header retains approved branding). Contact page panel and heading spacing tightened; verify live layout and embed height.

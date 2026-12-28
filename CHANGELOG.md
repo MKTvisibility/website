@@ -30,3 +30,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-27 — Corrected the company name to The Traveling Cameras in navigation, public service/career copy, confirmation page, and attribution label. Preserved existing URLs and form references.
 
 2026-12-27 — Switched Careers and The Traveling Cameras creator application embeds to the verified shared Careers & Creator Network form after a completed user submission with a stored PDF and email notification. Added fallback links and distinct CTA attribution. Historical forms and submissions remain open and intact.
+
+2026-12-27 — Removed duplicate cropped logo from the shared contact form; tightened contact-page heading and panel spacing and shortened initial embed height while preserving dynamic resizing, fallback link, form fields and completion redirect.
