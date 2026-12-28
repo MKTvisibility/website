@@ -100,3 +100,48 @@ body:has(main > .blog-article) .wolf-header {
     padding:6px 13px;
   }
 }
+
+/* Accessible live-text brand, with the green rising arrow and growth bars
+   drawn from the original MKT Visibility logo motif. */
+header.site-head a.brand,
+body.wolf-site header.wolf-header a.wolf-logo {
+  display:inline-flex;
+  flex:0 0 auto;
+  align-items:center;
+  gap:7px;
+  color:#092b40;
+  text-decoration:none;
+  white-space:nowrap;
+}
+header.site-head .mkt-wordmark,
+body.wolf-site header.wolf-header .mkt-wordmark {
+  font:800 21px/1 Arial,Helvetica,sans-serif;
+  letter-spacing:-.045em;
+  white-space:nowrap;
+}
+.mkt-growth-mark {
+  display:inline-block;
+  position:relative;
+  flex:0 0 26px;
+  width:26px;
+  height:32px;
+}
+.mkt-growth-mark::before,
+.mkt-growth-mark::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+}
+.mkt-growth-mark::before {
+  background:#38851f;
+  clip-path:polygon(0 82%, 63% 19%, 54% 12%, 100% 0, 89% 34%, 80% 27%, 5% 88%);
+}
+.mkt-growth-mark::after {
+  background:linear-gradient(90deg,transparent 0 7%,#38851f 7% 25%,transparent 25% 31%,#38851f 31% 48%,transparent 48% 54%,#38851f 54% 78%,transparent 78%);
+  clip-path:polygon(7% 96%, 78% 38%, 78% 100%, 7% 100%);
+}
+@media(max-width:1180px) {
+  header.site-head .mkt-wordmark,
+  body.wolf-site header.wolf-header .mkt-wordmark {font-size:20px}
+}
