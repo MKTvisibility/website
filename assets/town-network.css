@@ -90,6 +90,10 @@
 @media(max-width:1000px){.town-page .network-photo{align-items:start}.town-page .town-match-examples{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.town-page .passion-grid,.town-page .town-connection-grid,.town-page .town-match-examples{grid-template-columns:1fr;gap:14px}.town-page .town-connection-grid article+article{border-left:0;border-top:1px solid #4b6c7b;padding:14px 0 0}.town-page .passion-image.town-visual{aspect-ratio:4/3}.town-page .network-visual.town-visual{aspect-ratio:2/1}.town-page .town-match-examples{margin-top:14px}}
 
-/* Use the community network's own illustrative triptych on all town landing pages. The dedicated template is shared; individual town introductions remain local. */
-.town-page .mast-banner{box-shadow:0 12px 20px -9px rgba(9,43,64,.40);position:relative;z-index:2}
-.town-page .mast-banner>img{content:url("/assets/mkt-home/community-network-masthead.webp");object-fit:cover;object-position:center}
+
+/* Dedicated community-network art, with the same angled entrance and shadow as the homepage. */
+.town-page .mast-banner{box-shadow:0 12px 20px -9px rgba(9,43,64,.40);position:relative;z-index:2;min-height:clamp(164px,25vw,420px)}
+.town-page .mast-banner .banner-copy p{font-size:clamp(19px,2.05vw,32px);line-height:1.1}
+.town-page .mast-banner .banner-copy{padding-right:16px}
+.town-page .mast-banner>img{clip-path:polygon(9% 0,100% 0,100% 100%,0 100%);object-fit:cover;object-position:center}
+@media(max-width:760px){.town-page .mast-banner{min-height:0}.town-page .mast-banner .banner-copy p{font-size:28px}.town-page .mast-banner>img{clip-path:none}}
