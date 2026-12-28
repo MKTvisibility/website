@@ -16,3 +16,5 @@ Public, durable technical decisions only. For each new entry record date, decisi
 2026-12-27 — Use the approved horizontal MKT Visibility identity (navy MKT monogram with integrated green rising arrow, teal separator, serif Visibility with green underline) in active navigation. Keep the compact navigation proportions; preserve the original approved artwork and display only the logo via a responsive CSS crop in assets/banner-shadow.css.
 
 2026-12-27 — Contact and Claim Your Business each use one shared Tally form. The Traveling Camera project quote uses the Contact form on its own page. Keep all historical forms/submissions intact. Continue using existing career/creator forms until the consolidated replacement passes an upload and submission test. Record only source page and CTA label for new forms.
+
+2026-12-27 — Use the website's approved branded confirmation page for Tally completion redirects. Only pass a fixed form-type identifier; never pass submission details or uploaded-file links in URLs. Keep all existing forms/submissions intact.

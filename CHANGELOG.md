@@ -24,3 +24,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-27 — Published branded replacement Contact and Claim Your Business forms, verified test submissions and notification receipt, and switched contact/claim and Traveling Camera quote embeds; preserved the old forms and prior submissions. Added first-party CTA source attribution and corrected two legacy visibility-check links. New Careers form published for testing only; existing career and creator forms retained pending upload verification.
 
 2026-12-27 — Tightened homepage section spacing and aligned heading descriptions closer to titles. Replaced homepage author pricing cards with a concise author-service introduction and canonical author-page CTA, preserving the book feature and #options anchor. Alphabetized homepage footer links.
+
+2026-12-27 — Added a branded, noindex confirmation page at thank-you.html. It supports claim, contact and career confirmation wording without putting respondent details in the URL. Claim submission with an attachment verified in Tally; redirect activation follows public page verification.
