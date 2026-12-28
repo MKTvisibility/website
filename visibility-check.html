@@ -40,6 +40,9 @@
 .visibility-page .check-section + .check-section { border-top: 1px solid var(--line); }
 @media (max-width: 850px) { .visibility-page .coverage-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 650px) { .visibility-page :is(.coverage-grid, .process-grid, .sample-grid) { grid-template-columns: minmax(0, 1fr); } .visibility-page .order-panel .wolf-button { width: 100%; } }
+
+.visibility-page .check-section[aria-labelledby="visibility-process"] > .actions{display:flex;justify-content:center;text-align:center;width:100%}
+.visibility-page .check-section[aria-labelledby="visibility-process"] > .actions .wolf-button{max-width:100%;white-space:normal}
 </style>
 
 <meta property="og:image" content="https://mktvisibility.com/wolf-theme/assets/visibility-share.webp">
