@@ -53,7 +53,7 @@
     document.querySelectorAll('a[href]').forEach(annotate);
     const query = new URLSearchParams(location.search);
     const source = safePath(query.get('source_page'));
-    const label = safeLabel(query.get('source_link')) || (location.pathname === '/traveling-cameras.html' ? 'Traveling Camera project quote' : 'Direct form page');
+    const label = safeLabel(query.get('source_link')) || (location.pathname === '/traveling-cameras.html' ? 'Traveling Cameras project quote' : 'Direct form page');
     document.querySelectorAll('iframe[src], a[href]').forEach(el => {
       const key = el.tagName === 'IFRAME' ? 'src' : 'href';
       try {

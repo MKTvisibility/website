@@ -26,3 +26,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-27 — Tightened homepage section spacing and aligned heading descriptions closer to titles. Replaced homepage author pricing cards with a concise author-service introduction and canonical author-page CTA, preserving the book feature and #options anchor. Alphabetized homepage footer links.
 
 2026-12-27 — Added a branded, noindex confirmation page at form-confirmation.html. It supports claim, contact and career confirmation wording without putting respondent details in the URL. Claim submission with an attachment verified in Tally; redirect activation follows public page verification.
+
+2026-12-27 — Corrected the company name to The Traveling Cameras in navigation, public service/career copy, confirmation page, and attribution label. Preserved existing URLs and form references.
