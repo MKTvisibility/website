@@ -35,3 +35,14 @@
     if (anchor) update(anchor);
   }, true);
 })();
+
+/* Future MKT Visibility pages using the shared site helper inherit the same footer.
+   Explicitly connected pages load it directly, and unrelated non-MKT footers are untouched. */
+(() => {
+  if (document.querySelector('script[src*="/assets/site-footer.js"]')) return;
+  const footer = document.querySelector('footer#mkt-shared-footer') || [...document.querySelectorAll('footer')].find(el => /MKT\s+VISIBILITY/i.test(el.textContent));
+  if (!footer) return;
+  const script = document.createElement('script');
+  script.src = '/assets/site-footer.js';
+  document.head.appendChild(script);
+})();
