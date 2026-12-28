@@ -26,3 +26,6 @@ Public, durable technical decisions only. For each new entry record date, decisi
 2026-12-28 — Use the approved homepage-style navy headline and angled photographic masthead for For Authors, with a distinct white introduction before the full-width open-book feature. Page banners retain the shared bottom-edge drop shadow.
 
 2026-12-28 — Standard public marketing mastheads use the approved deep navy headline panel, teal sweep, angled topic-relevant photos, and soft lower drop shadow; mobile shows an uncropped triptych. Town template uses a dedicated illustrative statewide community-network photo, not individual verified location photographs. Keep full-page confirmation, redirects, admin/utility and personal noindex pages focused on their original purpose.
+
+## 2026-12-28 — canonical community links
+- New public navigation goes directly to verified final Loving Colorado town pages instead of legacy GitHub towns or redirect routes. Preserve legacy redirects for shared links.

@@ -48,3 +48,6 @@ Replace this short handoff after meaningful work with date, scope, affected path
 2026-12-28 — Direct town masthead image URLs and stylesheet cache version updated across all 369 pages; AI introduction photo height and alignment corrected. Browser desktop review identified and prompted these fixes; recheck updated public pages after deployment.
 
 2026-12-28 — About masthead uses two new optimized square WebP assets in assets/mkt-home/; the team portrait remains in the company story. Source and image dimensions inspected; verify deployed desktop and mobile crops.
+
+## 2026-12-28 — canonical community links
+- Updated active links to Denver and Estes Park to their direct LovingColorado.org town directories; preserved old handoff routes. Check deployment and all remaining active references.

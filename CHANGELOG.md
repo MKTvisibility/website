@@ -46,3 +46,6 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-28 — Visual QA correction: AI introduction photo now maintains its intended aspect ratio and starts alongside the headline. Updated the 369 town HTML masthead sources and cache keys directly, with accessible illustrative alt text; retained all form embeds and town-specific content.
 
 2026-12-28 — Replaced the two About masthead team-photo panels with original illustrative small-business artisan and marketing consultation photos. The third panel, headline, shadow, team photo below and page copy are unchanged.
+
+## 2026-12-28 — canonical community links
+- Corrected active Denver and Estes Park destinations to `https://lovingcolorado.org/denver/` and `https://lovingcolorado.org/estes-park/`, using direct HTTPS targets and preserving old shared redirects.
