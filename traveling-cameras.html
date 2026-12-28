@@ -63,6 +63,21 @@ footer{background:var(--navy);color:#e6eff2;padding:32px 0}.footer-grid{display:
 .traveling-intro h1{font-size:clamp(34px,3.55vw,51px);color:var(--navy)}
 .traveling-intro .hero-text p{color:var(--muted)}
 @media(max-width:760px){.mast-banner{grid-template-columns:1fr;min-height:0}.banner-copy{padding:20px 20px 12px}.banner-copy p{font-size:29px}.banner-copy .sweep::after{width:130px;margin:5px 0 0}.mast-banner>img{height:auto;max-height:170px;object-fit:cover;object-position:center}.traveling-intro .hero-top{gap:12px}.traveling-intro .hero-text p{font-size:16px}}
+
+/* Review refinements: eliminate premature wrapping and align section introductions. */
+.traveling-intro .hero-top{grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,2.2vw,32px);align-items:center}
+.traveling-intro .hero-text p{max-width:none}
+#businesses{padding-top:clamp(26px,3vw,44px)}
+#businesses .section-heading,#connect .section-heading{display:block;text-align:center;margin-bottom:24px}
+#businesses .section-heading h2,#connect .section-heading h2{font-size:clamp(30px,3.3vw,46px);text-wrap:balance}
+#businesses .section-heading h2::after,#connect .section-heading h2::after{margin-inline:auto;background-position:center}
+#businesses .section-heading p:not(.eyebrow),#connect .section-heading p:not(.eyebrow){max-width:none;text-wrap:pretty;margin:0 auto}
+.details p{flex:1 1 0;min-width:0;max-width:none}
+.forms-grid{align-items:stretch}
+.quote-column{min-width:0;display:flex;flex-direction:column;gap:clamp(18px,2vw,26px)}
+.quote-photo{position:relative;flex:1;min-height:220px;overflow:hidden;border-radius:10px;box-shadow:0 6px 17px #092b4012}
+.quote-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+@media(max-width:760px){.traveling-intro .hero-top{grid-template-columns:1fr;gap:12px}.details p{flex:1 1 100%}#businesses .section-heading,#connect .section-heading{text-align:center}.quote-photo{flex:none;aspect-ratio:4/3;min-height:0}.quote-column{gap:18px}}
 </style>
 <link rel="stylesheet" href="/assets/banner-shadow.css?v=20261227-title-sweep">
 </head>
@@ -95,7 +110,8 @@ footer{background:var(--navy);color:#e6eff2;padding:32px 0}.footer-grid{display:
 <section class="section future"><div class="wrap future-grid"><div><p class="eyebrow">In development</p><h2>More ways to discover Colorado through local lenses.</h2><p>Our longer-term vision for The Traveling Cameras is a place for creators to showcase their work, connect with communities and earn from their photography.</p></div><div class="future-list"><div class="future-item">Local creator profiles<small>Discover photographers by town and specialty.</small></div><div class="future-item">Event photo galleries<small>Explore photographs from local events and buy digital images.</small></div><div class="future-item">Photography marketplace<small>One place to discover and purchase work from participating photographers.</small></div><div class="future-item">Learning &amp; assignments<small>Photography classes and opportunities to put your skills into practice.</small></div></div></div></section>
 <section class="section" id="connect"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">Let's connect</p><h2 class="sweep">Ready to get started?</h2></div><p>Tell us whether you need creative services for your business or would like to be considered for future project opportunities.</p></div>
 <div class="forms-grid">
-<article class="form-card" id="quote"><h3>Request a Project Quote</h3><p>Share a few details about your business and what you'd like to capture in our MKT Visibility contact form.</p><iframe src="https://tally.so/embed/5XLK26?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" width="100%" height="760" title="MKT Visibility contact and project quote form" loading="lazy" style="display:block;border:0;background:white"></iframe><p><a href="/contact.html#contact-form">Open the contact page instead</a> if you have trouble with this form.</p></article>
+<div class="quote-column"><article class="form-card" id="quote"><h3>Request a Project Quote</h3><p>Share a few details about your business and what you'd like to capture in our MKT Visibility contact form.</p><iframe src="https://tally.so/embed/5XLK26?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" width="100%" height="760" title="MKT Visibility contact and project quote form" loading="lazy" style="display:block;border:0;background:white"></iframe><p><a href="/contact.html#contact-form">Open the contact page instead</a> if you have trouble with this form.</p></article>
+<figure class="quote-photo"><img src="/assets/mkt-home/traveling-cameras-project-quote.webp" alt="Illustrative videographer filming a local artisan demonstrating a handmade product" width="1254" height="1254" loading="lazy" decoding="async"></figure></div>
 <article class="form-card" id="apply"><h3>Join Our Creator Network</h3><p>Tell us about your work and the types of assignments you'd like to be considered for.</p><iframe src="https://tally.so/embed/dblqlq?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" width="100%" height="950" title="The Traveling Cameras creator application" loading="lazy" style="display:block;border:0;background:white"></iframe><p>Having trouble with the embedded form? <a href="https://tally.so/r/dblqlq" target="_blank" rel="noopener noreferrer">Open the application in a new tab.</a></p></article></div></div></section>
 </main><footer><div class="wrap"><div class="footer-grid"><div><div class="footer-brand">MKT <span>VISIBILITY</span></div><p>We Keep Your Business Visible.</p></div><nav class="foot-links" aria-label="Footer navigation"><a href="/">Home</a><a href="#businesses">Business Services</a><a href="#creators">Creator Network</a><a href="/careers.html">Careers</a><a href="#quote">Request a Quote</a><a href="#apply">Join the Network</a></nav></div><p class="legal">© 2026 MKT Visibility. Services and creator availability are subject to project scope and confirmation.</p></div></footer>
 <script>
