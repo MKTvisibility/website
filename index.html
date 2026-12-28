@@ -20,19 +20,25 @@
 <link rel="stylesheet" href="assets/author-upright-scene.css?v=20261227-upright-1">
 
 <style>
-.home-author-options{padding:clamp(28px,4vw,56px) 0}
-.home-author-options .author-option-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.home-author-options .author-option{display:flex;flex-direction:column;min-width:0;background:white}
-.home-author-options .author-option.featured{background:var(--pale)}
-.home-author-options .section-heading>div{min-width:0}
-.home-author-options .author-option .button{width:100%;white-space:normal;min-height:44px;margin-top:auto}
-.home-author-options .author-option .price sup{font-size:.55em;line-height:0;vertical-align:super}
-.home-author-options .author-hosting-note{margin:18px 0 0;color:var(--muted);line-height:1.5}
-@media(max-width:1050px){.home-author-options .author-option-grid{grid-template-columns:1fr}}
+/* Compact home sections and a single clear author-services destination. */
+.home-hero{padding:clamp(23px,2.6vw,38px) 0}
+.services,.network{padding:clamp(22px,2.5vw,36px) 0}
+.monthly-band{margin-top:20px}
+.community-links{margin-top:15px}
+.authors{padding:clamp(16px,1.8vw,26px) 0 0}
+.services .section-heading,.authors .section-heading{grid-template-columns:auto minmax(0,1fr);align-items:center;gap:clamp(15px,2vw,28px)}
+.services .section-heading>p,.authors .section-heading>p{max-width:52ch;padding-bottom:0}
+.home-author-link{padding:clamp(20px,2.4vw,34px) 0;background:white}
+.home-author-link .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px 30px}
+.home-author-link h2{font-size:clamp(25px,2.65vw,38px);margin-bottom:8px}
+.home-author-link p{max-width:80ch;color:var(--muted);line-height:1.5}
+.home-author-link .button{white-space:normal}
+.home-extras{padding-bottom:12px}
+@media(max-width:760px){.services .section-heading,.authors .section-heading,.home-author-link .wrap{grid-template-columns:1fr;gap:10px}.home-author-link .button{justify-self:start}}
 </style>
 <style>
-.home-reviews{padding:clamp(36px,5vw,70px) 0;background:#f7f9f7}
-.review-section-heading{text-align:center;margin:0 auto 28px}
+.home-reviews{padding:clamp(24px,2.7vw,38px) 0;background:#f7f9f7}
+.review-section-heading{text-align:center;margin:0 auto 20px}
 .review-section-heading .eyebrow{margin-bottom:8px}
 .review-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,24px);max-width:1200px;margin-inline:auto}
 .google-review-card{display:flex;flex-direction:column;align-items:center;min-width:0;background:#fff;border:1px solid #dfe8e1;border-radius:16px;padding:clamp(22px,3vw,35px);box-shadow:0 12px 35px #06243b0c;text-align:center}
@@ -92,57 +98,12 @@
 </section>
 <section class="authors" id="authors" aria-labelledby="authors-title"><div class="wrap">
  <div class="section-heading"><h2 class="sweep" id="authors-title">For Authors</h2><p>Creative marketing and production support to help you share your book, build your audience and reach more readers.</p></div>
- </div><div class="book-frame upright-book-frame"><div class="book upright-author-scene"><div><p class="eyebrow">Creative marketing for authors</p><h3 class="sweep">Bring your book to life.</h3><p>Imagine giving readers a chance to see your characters, step into your world and experience a moment from your story before they ever open your book.</p><p>A cinematic, AI-assisted mini-drama goes beyond a traditional book trailer. It uses selected scenes, character dialogue, narration and visual storytelling to introduce your book in a memorable way without revealing the entire plot.</p><p>Create your own video or let MKT Visibility help bring your vision to the screen.</p><div class="actions"><a class="button" href="#options">Explore your options</a><a class="button red" href="/contact.html#contact-form" >Discuss your book</a></div></div><figure><video controls playsinline preload="none" width="720" height="1280" poster="https://external.cdn.signal.is/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1IjoiaHR0cHM6Ly9zMy5hbWF6b25hd3MuY29tL3NpZ25hbC1wcm9kLTAxL2JvdHMvNmFlZTVlMGJlYjg3Y2ViNzMxMzI0YTdhLzAxYTJhNDI2LTE4ZTktNzFkMS04MjJlLTNhNmM5ZjI5ZjgxNSIsInYiOnRydWV9.ZMfgUU4bM1qS0k7DE089w2vYF0QufeVQYHO--BkB4mU?width=768&amp;format=webp" aria-label="Can Petergren Save the Lost Song? — Eryndor video"><source src="https://d2k000xfhitl0u.cloudfront.net/6aee5e0beb87ceb731324a7a%2Fout_01a2b3e5-ff49-7197-a0ec-553e05ac682f.mp4" type="video/mp4">Your browser does not support embedded video.</video>
+ </div><div class="book-frame upright-book-frame"><div class="book upright-author-scene"><div><p class="eyebrow">Creative marketing for authors</p><h3 class="sweep">Bring your book to life.</h3><p>Imagine giving readers a chance to see your characters, step into your world and experience a moment from your story before they ever open your book.</p><p>A cinematic, AI-assisted mini-drama goes beyond a traditional book trailer. It uses selected scenes, character dialogue, narration and visual storytelling to introduce your book in a memorable way without revealing the entire plot.</p><p>Create your own video or let MKT Visibility help bring your vision to the screen.</p><div class="actions"><a class="button" href="/author-mini-dramas.html#options">Explore your options</a><a class="button red" href="/contact.html#contact-form" >Discuss your book</a></div></div><figure><video controls playsinline preload="none" width="720" height="1280" poster="https://external.cdn.signal.is/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1IjoiaHR0cHM6Ly9zMy5hbWF6b25hd3MuY29tL3NpZ25hbC1wcm9kLTAxL2JvdHMvNmFlZTVlMGJlYjg3Y2ViNzMxMzI0YTdhLzAxYTJhNDI2LTE4ZTktNzFkMS04MjJlLTNhNmM5ZjI5ZjgxNSIsInYiOnRydWV9.ZMfgUU4bM1qS0k7DE089w2vYF0QufeVQYHO--BkB4mU?width=768&amp;format=webp" aria-label="Can Petergren Save the Lost Song? — Eryndor video"><source src="https://d2k000xfhitl0u.cloudfront.net/6aee5e0beb87ceb731324a7a%2Fout_01a2b3e5-ff49-7197-a0ec-553e05ac682f.mp4" type="video/mp4">Your browser does not support embedded video.</video>
         <figcaption><strong>Featured mini-drama: <em>Eryndor: The Lost Song</em></strong><br>Based on the novel by <a href="https://lovingcolorado.org/profile-durango-j-w-belmont.html" target="_blank" rel="noopener noreferrer">J. W. Belmont</a>, a Colorado fantasy author. <small>Intended for adult audiences.</small></figcaption></figure></div></div>
 </section>
-<section id="options" class="home-author-options author-options">
-    <div class="wrap">
-      <div class="section-heading"><div><h2 class="sweep">Three ways to bring your book to life</h2></div><p>Share your finished video, get personalized guidance or have us create a custom mini-drama for your book.</p></div>
-      <div class="author-option-grid">
-        <article class="author-option">
-          <h3>Bring your own video</h3>
-          <div class="price">Free<sup>*</sup></div>
-          <p><strong>Free video on your author profile</strong></p>
-          <p>Already have a book trailer or mini-drama? Let readers discover your story through your own video on your free author listing in the Loving Colorado community network.</p>
-          <ul>
-            <li>Upload your video to your own YouTube channel.</li>
-            <li>Set the video to public and share the link with us.</li>
-            <li>We'll embed it in your author profile at no cost.</li>
-          </ul>
-          <a class="button outline" href="/contact.html#contact-form">Share your video</a>
-        </article>
-        <article class="author-option">
-          <h3>Create your own with AI consulting</h3>
-          <div class="price">$149<sup>*</sup> <span>per hour</span></div>
-          <p><strong>One-hour minimum</strong></p>
-          <p>Want to learn how to turn your own writing into a mini-drama? Take the creative lead and use AI-assisted video tools to tell your story.</p>
-          <ul>
-            <li>Plan a short, spoiler-free adaptation.</li>
-            <li>Develop your characters, dialogue and visual direction.</li>
-            <li>Generate scenes, refine the results and assemble your video.</li>
-          </ul>
-          <p>Personalized AI consulting is available if you would like help getting started or guidance as you create your own mini-drama.</p>
-          <a class="button outline" href="/contact.html#contact-form">Ask about consulting</a>
-        </article>
-        <article class="author-option featured">
-          <h3>Let us create it for you</h3>
-          <div class="price"><span>Starting at</span> $1,580<sup>*</sup></div>
-          <p>Work with MKT Visibility to adapt your selected scenes into a custom promotional mini-drama.</p>
-          <ul>
-            <li>Story and script development</li>
-            <li>Character and scene planning</li>
-            <li>AI-assisted video generation, narration and dialogue</li>
-            <li>Editing, review and agreed revisions</li>
-          </ul>
-          <p>We'll provide an estimate before production. Length, complexity and any separately agreed third-party production costs affect the total quote.</p>
-          <p><strong>Already paid for an AI consulting session?</strong> If you decide you'd rather have us bring your book to life, receive a $149 credit toward your custom mini-drama.</p>
-          <a class="button red" href="/contact.html#contact-form">Request a project estimate</a>
-        </article>
-      </div>
-      <p class="author-hosting-note"><strong>* Optional video hosting:</strong> Host your video on your own public YouTube channel and share the link with us for free embedding on your author profile, or have us host your video for <strong>$20 per month</strong>.</p>
-      <p class="author-timeline"><strong>Production timeline: up to three weeks for a standard mini-drama</strong> once the project scope and source materials are approved. More complex projects may require additional time, which we'll discuss before beginning.</p>
-    </div>
-  </section>
+<section id="options" class="home-author-link" aria-labelledby="author-services-title">
+  <div class="wrap"><div><h2 id="author-services-title">Creative support for your next chapter.</h2><p>Share your own book video on a free author profile, get personalized AI consulting to create a mini-drama yourself, or let MKT Visibility bring selected scenes from your book to life. Explore our author services, examples and production options.</p></div><a class="button" href="/author-mini-dramas.html">Explore Services for Authors</a></div>
+</section>
 <section class="home-reviews" id="reviews" aria-labelledby="reviews-title">
   <div class="wrap">
     <div class="review-section-heading"><p class="eyebrow">Google Reviews</p><h2 id="reviews-title">What Our Clients Say</h2></div>
@@ -171,7 +132,7 @@
 </div></details></div></section>
 <section class="contact-band" id="contact"><div class="wrap"><div><h2>Let's talk about your business.</h2><p>Tell us what you're working on and how MKT Visibility can help you get more visibility.</p></div><a class="button red" href="/contact.html#contact-form" >Contact MKT Visibility</a></div></section>
 </main>
-<footer class="site-footer"><div class="wrap"><div class="footer-brand">MKT <span>VISIBILITY</span></div><p>We Keep Your Business Visible.</p><nav class="footer-links" aria-label="Footer navigation"><a href="./">Home</a><a href="#services">Services</a><a href="/claim-your-business.html">Claim Your Business</a><a href="#network">Our Network</a><a href="/traveling-cameras.html">The Traveling Camera</a><a href="author-mini-dramas.html">For Authors</a><a href="/about.html">About</a><a href="/careers.html">Careers</a><a href="/contact.html#contact-form" >Contact</a><a href="https://mktcolorado.com/" target="_blank" rel="noopener noreferrer">MKT Colorado</a><a href="/blog.html">Blog</a><a href="#faq">FAQ</a><a href="/claim-your-business.html#claim-listing">Free directory listing</a><a href="https://www.facebook.com/profile.php?id=61594428531114" target="_blank" rel="noopener noreferrer">Facebook</a><a href="/sitemap.html">Site Map</a></nav><div class="copyright">© 2026 MKT Visibility. All rights reserved. Service quotes depend on agreed scope; advertising spend and third-party costs are separate unless included in writing.</div></div></footer>
+<footer class="site-footer"><div class="wrap"><div class="footer-brand">MKT <span>VISIBILITY</span></div><p>We Keep Your Business Visible.</p><nav class="footer-links" aria-label="Footer navigation"><a href="/about.html">About</a><a href="/blog.html">Blog</a><a href="/careers.html">Careers</a><a href="/claim-your-business.html">Claim Your Business</a><a href="/contact.html#contact-form" >Contact</a><a href="https://www.facebook.com/profile.php?id=61594428531114" target="_blank" rel="noopener noreferrer">Facebook</a><a href="#faq">FAQ</a><a href="author-mini-dramas.html">For Authors</a><a href="/claim-your-business.html#claim-listing">Free directory listing</a><a href="./">Home</a><a href="https://mktcolorado.com/" target="_blank" rel="noopener noreferrer">MKT Colorado</a><a href="#network">Our Network</a><a href="#services">Services</a><a href="/sitemap.html">Site Map</a><a href="/traveling-cameras.html">The Traveling Camera</a></nav><div class="copyright">© 2026 MKT Visibility. All rights reserved. Service quotes depend on agreed scope; advertising spend and third-party costs are separate unless included in writing.</div></div></footer>
 <script>
   const toggle=document.querySelector('.menu-toggle'),links=document.getElementById('main-links');
   toggle.addEventListener('click',()=>{const open=links.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open))});
