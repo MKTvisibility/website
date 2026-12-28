@@ -60,3 +60,5 @@ Replace this short handoff after meaningful work with date, scope, affected path
 2026-12-28 — Blog temporarily unlinked from navigation and both sitemaps; 19 original blog pages unchanged. Source links and XML validated; public deployment and rendering still require verification.
 
 2026-12-28 — Shared footer includes the green homepage CTA (assets/site-footer.js). All existing shared-footer consumers inherit it, including town pages; standalone redirects and utilities without the shared footer remain unchanged. Syntax, CTA destination and one-band/anchor initialization checked; deployed visual verification still needed.
+
+2026-12-28 — AI & Automation: removed only the crossed-out ai-close section from ai-and-automation.html. Shared contact/footer retained. Source checked; verify after deployment.
