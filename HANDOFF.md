@@ -34,3 +34,5 @@ Replace this short handoff after meaningful work with date, scope, affected path
 2026-12-27 — Owner tested Claim and Careers uploads; both stored attachments and notifications. Careers and Traveling Cameras now use shared dblqlq application; all master forms have branded completion redirects. Prior forms remain published. Verify deployment and embedded rendering.
 
 2026-12-27 — Contact form 5XLK26 styling: removed the duplicate cropped logo (site header retains approved branding). Contact page panel and heading spacing tightened; verify live layout and embed height.
+
+2026-12-27 — About page: removed the owner-marked introductory paragraphs so the team photo and company story begin directly below Meet the Team. Source reviewed; live desktop and mobile rendering remain to verify.
