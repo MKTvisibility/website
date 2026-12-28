@@ -115,7 +115,7 @@ body.wolf-site header.wolf-header a.wolf-logo {
 }
 header.site-head .mkt-wordmark,
 body.wolf-site header.wolf-header .mkt-wordmark {
-  font:800 21px/1 Arial,Helvetica,sans-serif;
+  font:800 38px/1 Arial,Helvetica,sans-serif;
   letter-spacing:-.045em;
   white-space:nowrap;
 }
@@ -143,5 +143,19 @@ body.wolf-site header.wolf-header .mkt-wordmark {
 }
 @media(max-width:1180px) {
   header.site-head .mkt-wordmark,
-  body.wolf-site header.wolf-header .mkt-wordmark {font-size:20px}
+  body.wolf-site header.wolf-header .mkt-wordmark {font-size:30px}
+  .mkt-growth-mark {flex-basis:22px;width:22px;height:26px}
+}
+
+/* Let the wordmark glyphs fill the height of the arrow without increasing the header. */
+@media(min-width:1181px) and (max-width:1370px) {
+  header.site-head nav.mast-nav .main-links,
+  body.wolf-site header.wolf-header .wolf-links {gap:14px}
+  header.site-head .main-links > a + a:not(.button)::before,
+  body.wolf-site header.wolf-header .wolf-links > a + a:not(.wolf-button):not([href="/claim-your-business.html"])::before {left:-8px}
+}
+@media(max-width:400px) {
+  header.site-head .mkt-wordmark,
+  body.wolf-site header.wolf-header .mkt-wordmark {font-size:26px}
+  .mkt-growth-mark {flex-basis:20px;width:20px;height:23px}
 }
