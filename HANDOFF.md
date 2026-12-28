@@ -18,3 +18,5 @@ Replace this short handoff after meaningful work with date, scope, affected path
 2026-12-27 — Traveling Cameras: approved standalone page, existing assets, Tally quote and creator application forms, sitewide shared navigation and footer link updates, and sitemap entries. Forms published; no paid features added. Source verified; verify public page, responsive layouts and actual inquiry delivery after deployment.
 
 2026-12-27 — Careers page and dedicated published application form; restored The Traveling Camera business services and removed the shortcut cards. Updated footer navigation and sitemaps. Source reviewed; verify live rendering and form embed after deployment. No application test submitted.
+
+2026-12-27 — Claim profile CTA now appears next to the homepage Colorado network introduction, stacking on narrow screens. Main navigation no longer includes the claim link; existing claim page, forms and footer links are unchanged. Verify live deployment and mobile layout.

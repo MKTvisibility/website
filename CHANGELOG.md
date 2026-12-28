@@ -16,3 +16,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-27 — Added the approved `traveling-cameras.html` service and creator-network page, two separate Tally forms, navigation/CTA destinations and sitemap entries. Preserved image aspect ratio, shared analytics, and external-link policy. Source and published form configuration checked; public deployment and responsive browser checks follow.
 
 2026-12-27 — Restored the business services section on `traveling-cameras.html` and removed only the two audience shortcut cards. Added `careers.html`, the photography/videography application form, footer links and sitemap entries. Preserved existing quote and creator forms, analytics and responsive navigation. Source and form configuration checked; deployment verification pending.
+
+2026-12-27 — Moved the claim-profile CTA from the main navigation into the homepage Colorado community network introduction; preserved its destination, footer links and responsive layout. Updated standalone and shared navigation. Source reviewed; live deployment and rendering follow.
