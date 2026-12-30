@@ -64,3 +64,7 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-28 — Restored AI & Automation's original “Use the tools. Keep the human part.” closing section at the owner's direction. AI & Automation and For Authors now opt out of the generic green contact band while retaining their original tailored sections and shared navy footer.
 
 2026-12-30 — Added Longmont Public Media to the branded profile examples in `claim-your-business.html`; the linked 16:9 thumbnail recreates its panoramic header using the existing public studio, logo and orientation still. Preserved the other examples, form and pricing. Source readback and asset paths verified; live rendering/deployment still to verify.
+
+## 2026-12-30 — Public network search and showcase thumbnail
+- MKT Visibility public sitemap pages participate in the centralized Loving Colorado search at `https://lovingcolorado.org/search.html`. After adding or changing a public page, update its sitemap and refresh the shared supplemental network search index in MKTvisibility/Colorado. Leave private pages, unpublished pitches, and noindex utilities out of search.
+- Longmont Public Media now uses the actual 1280 × 720 desktop browser screenshot in the branded profile showcase, rather than a reconstructed hero. The live page was visually verified alongside the other example cards.

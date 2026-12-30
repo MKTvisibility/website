@@ -23,3 +23,7 @@ For all website pages and templates in this repository:
 - Preserve the approved wolf-theme design, responsive navigation, existing calls to action and forms.
 - Use the approved service label “Website support and AI consulting” where that service is described; avoid unsupported claims or unverifiable promises.
 - Do not publish draft client work, internal audit results, private rates or business plans. Preserve existing public service pages and avoid unsolicited global copy changes.
+
+## 2026-12-30 — Public network search and showcase thumbnail
+- MKT Visibility public sitemap pages participate in the centralized Loving Colorado search at `https://lovingcolorado.org/search.html`. After adding or changing a public page, update its sitemap and refresh the shared supplemental network search index in MKTvisibility/Colorado. Leave private pages, unpublished pitches, and noindex utilities out of search.
+- Longmont Public Media now uses the actual 1280 × 720 desktop browser screenshot in the branded profile showcase, rather than a reconstructed hero. The live page was visually verified alongside the other example cards.

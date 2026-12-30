@@ -66,3 +66,7 @@ Replace this short handoff after meaningful work with date, scope, affected path
 2026-12-28 — Restored original AI closing CTA from prior commit; marked AI & Automation and For Authors as custom contact pages and updated the shared footer script to omit the generic band only for these pages. Both scripts use a fresh cache key. Verify deployed visual layout.
 
 2026-12-30 — Claim Your Business: added Longmont Public Media as the first branded-profile example with a linked thumbnail using the original Loving Longmont header assets. Source readback matched the intended change; the seven cards, existing responsive grid, pricing and form are intact. Verify live deployment and appearance at desktop and mobile widths.
+
+## 2026-12-30 — Public network search and showcase thumbnail
+- MKT Visibility public sitemap pages participate in the centralized Loving Colorado search at `https://lovingcolorado.org/search.html`. After adding or changing a public page, update its sitemap and refresh the shared supplemental network search index in MKTvisibility/Colorado. Leave private pages, unpublished pitches, and noindex utilities out of search.
+- Longmont Public Media now uses the actual 1280 × 720 desktop browser screenshot in the branded profile showcase, rather than a reconstructed hero. The live page was visually verified alongside the other example cards.
