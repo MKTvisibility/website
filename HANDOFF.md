@@ -64,3 +64,5 @@ Replace this short handoff after meaningful work with date, scope, affected path
 2026-12-28 — AI & Automation: removed only the crossed-out ai-close section from ai-and-automation.html. Shared contact/footer retained. Source checked; verify after deployment.
 
 2026-12-28 — Restored original AI closing CTA from prior commit; marked AI & Automation and For Authors as custom contact pages and updated the shared footer script to omit the generic band only for these pages. Both scripts use a fresh cache key. Verify deployed visual layout.
+
+2026-12-30 — Claim Your Business: added Longmont Public Media as the first branded-profile example with a linked thumbnail using the original Loving Longmont header assets. Source readback matched the intended change; the seven cards, existing responsive grid, pricing and form are intact. Verify live deployment and appearance at desktop and mobile widths.
