@@ -62,3 +62,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 2026-12-28 — Removed the redundant closing MKT approach/contact section from the AI & Automation page; the standard shared contact footer now follows the benefits cards. All other page content remains unchanged.
 
 2026-12-28 — Restored AI & Automation's original “Use the tools. Keep the human part.” closing section at the owner's direction. AI & Automation and For Authors now opt out of the generic green contact band while retaining their original tailored sections and shared navy footer.
+
+2026-12-30 — Added Longmont Public Media to the branded profile examples in `claim-your-business.html`; the linked 16:9 thumbnail recreates its panoramic header using the existing public studio, logo and orientation still. Preserved the other examples, form and pricing. Source readback and asset paths verified; live rendering/deployment still to verify.
