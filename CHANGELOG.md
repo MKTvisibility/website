@@ -68,3 +68,5 @@ Append short, dated public-safe summaries of meaningful changes. Include relevan
 ## 2026-12-30 — Public network search and showcase thumbnail
 - MKT Visibility public sitemap pages participate in the centralized Loving Colorado search at `https://lovingcolorado.org/search.html`. After adding or changing a public page, update its sitemap and refresh the shared supplemental network search index in MKTvisibility/Colorado. Leave private pages, unpublished pitches, and noindex utilities out of search.
 - Longmont Public Media now uses the actual 1280 × 720 desktop browser screenshot in the branded profile showcase, rather than a reconstructed hero. The live page was visually verified alongside the other example cards.
+
+2026-12-31 — Added Kirsten Pederson Donner / KKP Imaginations as a clearly labeled video upgrade preview on Claim Your Business, with the actual current desktop screenshot. Kept the ten other cards, existing grid, form and pricing unchanged.
